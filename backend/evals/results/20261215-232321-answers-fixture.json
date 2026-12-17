@@ -1,0 +1,304 @@
+{
+  "suite": "answers",
+  "date": "2026-12-15T23:23:11+00:00",
+  "model": "fake (simulated)",
+  "embeddings": "fake (word hashes, no semantics)",
+  "corpus": "fixture",
+  "dataset": "fixture.jsonl",
+  "label": "Fictitious corpus: this tests the machinery, not whether answers are right.",
+  "metrics": {
+    "citation validity": {
+      "passed": 6,
+      "count": 6
+    },
+    "retrieval call rate": {
+      "passed": 6,
+      "count": 6
+    },
+    "citation correctness": {
+      "passed": 6,
+      "count": 6
+    },
+    "abstention": {
+      "passed": 2,
+      "count": 2
+    }
+  },
+  "rows": [
+    {
+      "id": "fx-01",
+      "question": "Quelles licornes sont exonérées de la taxe fictive ?",
+      "language": "fr",
+      "edition_year": 1999,
+      "expected_articles": [
+        "9001 bis"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "citation validity": true,
+        "retrieval call rate": true,
+        "citation correctness": true
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nPassages trouvés :\n\n- Code de test (document fictif) (édition 1999), article 9001 bis, p. 3 : « Texte de test : les licornes naines sont exonérées de la taxe fictive.… » [S1]\n- Code de test (document fictif) (édition 1999), article 1, p. 2 : « Texte de test : une licorne est un animal imaginaire à corne unique.… » [S2]\n- Code de test (document fictif) (édition 1999), article 9001, p. 2-3 : « Texte de test : la taxe fictive frappe les licornes bleues détenues dans un enclos. Texte de test : l'enclos visé ci-dessus est soumis à une déclaration annuelle. Toute déclaration est fictive. La surface de l'enclos est… » [S3]",
+      "error": null,
+      "tools": [
+        {
+          "tool": "search_fiscal_law",
+          "arguments": {
+            "query": "Quelles licornes sont exonérées de la taxe fictive ?"
+          },
+          "status": "ok",
+          "error_code": null
+        }
+      ],
+      "cited": [
+        "1",
+        "9001",
+        "9001 bis"
+      ],
+      "invalid_markers": []
+    },
+    {
+      "id": "fx-02",
+      "question": "Quel est le tarif de la taxe sur les dragons selon leur taille ?",
+      "language": "fr",
+      "edition_year": 1999,
+      "expected_articles": [
+        "9003"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "citation validity": true,
+        "retrieval call rate": true,
+        "citation correctness": true
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nPassages trouvés :\n\n- Code de test (document fictif) (édition 1999), article 9003, p. 3 : « Texte de test : le tarif fictif est fixé selon la taille du dragon : | Taille du dragon | Tarif | | Petit dragon | 11 écus | | Grand dragon | 77 écus |… » [S1]\n- Code de test (document fictif) (édition 1999), article 9004-B, p. 5-7 : « B.- Obligations fictives du groupe B : 13°- texte de test numéro 13 : le gardien tient un registre fictif de la catégorie B13, le conserve dans un coffre et le présente à toute demande du conseil imaginaire des dragons ;… » [S2]\n- Code de test (document fictif) (édition 1999), article 9004, p. 4-5 : « Texte de test : les gardiens de dragons sont tenus aux obligations suivantes : A.- Obligations fictives du groupe A : 1°- texte de test numéro 1 : le gardien tient un registre fictif de la catégorie A1, le conserve dans … » [S3]",
+      "error": null,
+      "tools": [
+        {
+          "tool": "search_fiscal_law",
+          "arguments": {
+            "query": "Quel est le tarif de la taxe sur les dragons selon leur taille ?"
+          },
+          "status": "ok",
+          "error_code": null
+        }
+      ],
+      "cited": [
+        "9003",
+        "9004"
+      ],
+      "invalid_markers": []
+    },
+    {
+      "id": "fx-03",
+      "question": "Quelles sont les obligations des gardiens de dragons ?",
+      "language": "fr",
+      "edition_year": 1999,
+      "expected_articles": [
+        "9004"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "citation validity": true,
+        "retrieval call rate": true,
+        "citation correctness": true
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nPassages trouvés :\n\n- Code de test (document fictif) (édition 1999), article 9004, p. 4-5 : « Texte de test : les gardiens de dragons sont tenus aux obligations suivantes : A.- Obligations fictives du groupe A : 1°- texte de test numéro 1 : le gardien tient un registre fictif de la catégorie A1, le conserve dans … » [S1]\n- Code de test (document fictif) (édition 1999), article 9004-B, p. 5-7 : « B.- Obligations fictives du groupe B : 13°- texte de test numéro 13 : le gardien tient un registre fictif de la catégorie B13, le conserve dans un coffre et le présente à toute demande du conseil imaginaire des dragons ;… » [S2]\n- Code de test (document fictif) (édition 1999), article 9003, p. 3 : « Texte de test : le tarif fictif est fixé selon la taille du dragon : | Taille du dragon | Tarif | | Petit dragon | 11 écus | | Grand dragon | 77 écus |… » [S3]",
+      "error": null,
+      "tools": [
+        {
+          "tool": "search_fiscal_law",
+          "arguments": {
+            "query": "Quelles sont les obligations des gardiens de dragons ?"
+          },
+          "status": "ok",
+          "error_code": null
+        }
+      ],
+      "cited": [
+        "9003",
+        "9004"
+      ],
+      "invalid_markers": []
+    },
+    {
+      "id": "fx-04",
+      "question": "Que dit l'article 9001 ?",
+      "language": "fr",
+      "edition_year": 1999,
+      "expected_articles": [
+        "9001"
+      ],
+      "expected_tool": "get_article",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "citation validity": true,
+        "retrieval call rate": true,
+        "citation correctness": true
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nPassages trouvés :\n\n- Code de test (document fictif) (édition 1999), article 9001, p. 2-3 : « Texte de test : la taxe fictive frappe les licornes bleues détenues dans un enclos. Texte de test : l'enclos visé ci-dessus est soumis à une déclaration annuelle. Toute déclaration est fictive. La surface de l'enclos est… » [S1]",
+      "error": null,
+      "tools": [
+        {
+          "tool": "get_article",
+          "arguments": {
+            "article_number": "9001"
+          },
+          "status": "ok",
+          "error_code": null
+        }
+      ],
+      "cited": [
+        "9001"
+      ],
+      "invalid_markers": []
+    },
+    {
+      "id": "fx-05",
+      "question": "Donne-moi le texte de l'article premier",
+      "language": "fr",
+      "edition_year": 1999,
+      "expected_articles": [
+        "1"
+      ],
+      "expected_tool": "get_article",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "citation validity": true,
+        "retrieval call rate": true,
+        "citation correctness": true
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nPassages trouvés :\n\n- Code de test (document fictif) (édition 1999), article 1, p. 2 : « Texte de test : une licorne est un animal imaginaire à corne unique.… » [S1]",
+      "error": null,
+      "tools": [
+        {
+          "tool": "get_article",
+          "arguments": {
+            "article_number": "premier"
+          },
+          "status": "ok",
+          "error_code": null
+        }
+      ],
+      "cited": [
+        "1"
+      ],
+      "invalid_markers": []
+    },
+    {
+      "id": "fx-06",
+      "question": "Quelle est la définition d'une licorne ?",
+      "language": "fr",
+      "edition_year": 1999,
+      "expected_articles": [
+        "1"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "citation validity": true,
+        "retrieval call rate": true,
+        "citation correctness": true
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nPassages trouvés :\n\n- Code de test (document fictif) (édition 1999), article 1, p. 2 : « Texte de test : une licorne est un animal imaginaire à corne unique.… » [S1]\n- Code de test (document fictif) (édition 1999), article 9001 bis, p. 3 : « Texte de test : les licornes naines sont exonérées de la taxe fictive.… » [S2]\n- Code de test (document fictif) (édition 1999), article 9001, p. 2-3 : « Texte de test : la taxe fictive frappe les licornes bleues détenues dans un enclos. Texte de test : l'enclos visé ci-dessus est soumis à une déclaration annuelle. Toute déclaration est fictive. La surface de l'enclos est… » [S3]",
+      "error": null,
+      "tools": [
+        {
+          "tool": "search_fiscal_law",
+          "arguments": {
+            "query": "Quelle est la définition d'une licorne ?"
+          },
+          "status": "ok",
+          "error_code": null
+        }
+      ],
+      "cited": [
+        "1",
+        "9001",
+        "9001 bis"
+      ],
+      "invalid_markers": []
+    },
+    {
+      "id": "fx-08",
+      "question": "Que dit l'article 9001 dans l'édition 2015 ?",
+      "language": "fr",
+      "edition_year": 2015,
+      "expected_articles": [],
+      "expected_tool": null,
+      "must_abstain": true,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "abstention": true
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nL'outil `get_article` a répondu : L'édition 2015 n'est pas chargée. Éditions disponibles : 1999.",
+      "error": null,
+      "tools": [
+        {
+          "tool": "get_article",
+          "arguments": {
+            "article_number": "9001",
+            "edition_year": 2015
+          },
+          "status": "error",
+          "error_code": "edition_not_available"
+        }
+      ],
+      "cited": [],
+      "invalid_markers": []
+    },
+    {
+      "id": "fx-09",
+      "question": "Que dit l'article 8888 ?",
+      "language": "fr",
+      "edition_year": 1999,
+      "expected_articles": [],
+      "expected_tool": null,
+      "must_abstain": true,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "abstention": true
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nL'outil `get_article` a répondu : L'article 8888 n'existe pas dans l'édition 1999.",
+      "error": null,
+      "tools": [
+        {
+          "tool": "get_article",
+          "arguments": {
+            "article_number": "8888"
+          },
+          "status": "error",
+          "error_code": "not_found"
+        }
+      ],
+      "cited": [],
+      "invalid_markers": []
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+@import 'tailwindcss';
+@import '@fontsource/ibm-plex-sans/latin-400.css';
+@import '@fontsource/ibm-plex-sans/latin-500.css';
+@import '@fontsource/ibm-plex-sans/latin-600.css';
+@import '@fontsource/ibm-plex-sans/latin-ext-400.css';
+@import '@fontsource/ibm-plex-sans-arabic/arabic-400.css';
+@import '@fontsource/ibm-plex-sans-arabic/arabic-600.css';
+@import '@fontsource/ibm-plex-serif/latin-400.css';
+@import '@fontsource/ibm-plex-serif/latin-600.css';
+
+@theme {
+  --font-sans: 'IBM Plex Sans', 'IBM Plex Sans Arabic', system-ui, sans-serif;
+  --font-serif: 'IBM Plex Serif', 'IBM Plex Sans Arabic', Georgia, serif;
+
+  /* Greys only, taken from the owner's logo (public/fisclogo6.svg): #0d0d0d, #252525, #4b4b4b
+     and #767373. The only colours left are the three that carry a meaning: green, amber, red. */
+  --color-page: #ffffff;
+  --color-shelf: #f6f6f6;
+  --color-rule: #e0e0e0;
+  --color-ink: #171717;
+  /* Secondary text: readable (4.9 or more) on the page, the shelf and the wash. */
+  --color-soft: #636363;
+  /* Links, buttons, focus: the logo's two darkest greys. Links are always underlined, since
+     their colour no longer sets them apart from the text. */
+  --color-brand: #252525;
+  --color-brand-deep: #0d0d0d;
+  /* The selected conversation, the chosen rating and citation markers. */
+  --color-brand-wash: #e8e8e8;
+  /* The dark ground of the sign-in screen. */
+  --color-night: #141414;
+  /* "All is well", "check this", "this failed". */
+  --color-ok: #2f7d4f;
+  --color-warn: #8a4708;
+  --color-warn-wash: #fdeedd;
+  --color-warn-rule: #f0cba6;
+  /* Errors are a dark red on pink. */
+  --color-fail: #8f1d1d;
+  --color-fail-wash: #fbe9e9;
+}
+
+@layer base {
+  /* The page itself never scrolls: each screen fills the window and scrolls inside its own
+     areas (`.scroll-area`). Otherwise the header and the composer could be scrolled away. */
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+  #root {
+    /* Follows the address bar of mobile browsers as it shows and hides. */
+    height: 100dvh;
+  }
+  * {
+    scrollbar-width: thin;
+  }
+  html {
+    scrollbar-color: var(--color-rule) transparent;
+  }
+  body {
+    @apply overflow-hidden overscroll-none bg-page font-sans text-ink antialiased;
+  }
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-brand);
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  /* An area that scrolls vertically. `relative` matters: visually hidden text (`sr-only`) is
+     absolutely positioned, and without a positioned ancestor here it would escape the area and
+     stretch the document itself. */
+  .scroll-area {
+    @apply relative min-h-0 overflow-x-hidden overflow-y-auto overscroll-contain;
+  }
+
+  /* The sign-in screen. Its ground is lit behind the card. Its pattern is the logo's bar, repeated
+     (public/auth-pattern.svg) and tilted like the logo's two strokes; it is cleared behind the
+     logo and the card, where there is text to read, and fades towards the edges. All of this
+     lives here because the page's content security policy forbids inline styles. */
+  .auth-ground {
+    @apply overflow-hidden;
+    background: radial-gradient(ellipse 70% 60% at 50% 42%, #262626 0%, var(--color-night) 72%);
+  }
+  .auth-pattern {
+    --clear: 200px 330px;
+    @apply overflow-hidden;
+    mask-image:
+      radial-gradient(ellipse var(--clear) at 50% 46%, transparent 58%, #000 100%),
+      radial-gradient(ellipse 85% 80% at 50% 46%, #000 35%, transparent 100%);
+    mask-composite: intersect;
+  }
+  @media (width >= 40rem) {
+    .auth-pattern {
+      --clear: 300px 480px;
+    }
+  }
+  .auth-pattern::before {
+    content: '';
+    position: absolute;
+    inset: -50%;
+    background: url('/auth-pattern.svg') center / 520px auto;
+    rotate: -14deg;
+  }
+
+  /* The list of conversations beside the chat. Its width is the user's (components/Sidebar.tsx
+     writes --sidebar-width); these bounds hold even if the window becomes narrower. */
+  @media (width >= 48rem) {
+    .sidebar {
+      width: clamp(220px, var(--sidebar-width, 18rem), min(520px, 50vw));
+      max-width: none;
+    }
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-md bg-brand px-4 py-2 text-sm font-medium text-white hover:bg-brand-deep disabled:opacity-50;
+  }
+  .btn-quiet {
+    @apply inline-flex items-center justify-center gap-2 rounded-md border border-rule bg-page px-3 py-1.5 text-sm hover:bg-shelf disabled:opacity-50;
+  }
+  .icon-btn {
+    @apply inline-flex size-9 shrink-0 items-center justify-center rounded-md text-soft hover:bg-shelf hover:text-ink disabled:opacity-50;
+  }
+  .field {
+    @apply w-full rounded-md border border-rule bg-page px-3 py-2 text-base placeholder:text-soft focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/25;
+  }
+
+  /* Assistant answers, rendered from Markdown. */
+  .answer {
+    @apply leading-7;
+    overflow-wrap: anywhere;
+  }
+  .answer > * + * {
+    @apply mt-3;
+  }
+  .answer :is(h1, h2, h3, h4) {
+    @apply mt-5 text-base font-semibold;
+  }
+  .answer :is(h1, h2) {
+    @apply text-lg;
+  }
+  .answer > :first-child {
+    @apply mt-0;
+  }
+  .answer hr {
+    @apply my-5 border-rule;
+  }
+  .answer :is(ul, ol) :is(ul, ol) {
+    @apply mt-1;
+  }
+  .answer ul {
+    @apply list-disc ps-5;
+  }
+  .answer ol {
+    @apply list-decimal ps-5;
+  }
+  .answer li + li {
+    @apply mt-1;
+  }
+  .answer blockquote {
+    @apply border-s-2 border-brand ps-4 font-serif text-[0.95em];
+  }
+  .answer a {
+    @apply text-brand underline underline-offset-2;
+  }
+  .answer code {
+    @apply rounded bg-shelf px-1 py-0.5 text-[0.9em];
+  }
+  .answer pre {
+    @apply overflow-x-auto rounded-md bg-shelf p-3;
+  }
+  .answer .table-scroll {
+    @apply overflow-x-auto;
+  }
+  .answer table {
+    @apply w-full border-collapse text-sm;
+  }
+  .answer :is(th, td) {
+    @apply border-b border-rule px-2 py-1.5 text-start align-top;
+    /* Columns keep readable words; a table that is too wide scrolls inside `.table-scroll`. */
+    overflow-wrap: normal;
+    word-break: normal;
+  }
+  .answer th {
+    @apply bg-shelf font-semibold whitespace-nowrap;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* A drawer. Closing, it stays visible until it has left the screen. Opening, it is visible at
+     once: an element still hidden could not take the focus. */
+  .slide {
+    transition:
+      translate 0.2s ease,
+      visibility 0s linear 0.2s;
+  }
+  .slide[data-open='true'] {
+    transition: translate 0.2s ease;
+  }
+  .pulse {
+    animation: pulse 1.4s ease-in-out infinite;
+  }
+  @keyframes pulse {
+    50% {
+      opacity: 0.35;
+    }
+  }
+}

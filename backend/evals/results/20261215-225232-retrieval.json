@@ -1,0 +1,858 @@
+{
+  "suite": "retrieval",
+  "date": "2026-12-15T22:52:31+00:00",
+  "model": "fake (simulated)",
+  "embeddings": "fake (word hashes, no semantics)",
+  "corpus": "loaded corpus",
+  "dataset": "cgi_2026_draft.jsonl",
+  "label": "**DRAFT RUN: no row has been verified by a person. Not a reportable result.**",
+  "metrics": {
+    "recall@5": {
+      "passed": 21,
+      "count": 35
+    }
+  },
+  "rows": [
+    {
+      "id": "fr-01",
+      "question": "Quel est le taux normal de la TVA ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "99"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "recall@5": true
+      },
+      "found": [
+        "99",
+        "Annexes, DECRET N°2-06-574 DU 10 HIJA 1427 (31 DECEMBRE 2006) PRIS POUR L'APPLICATION DE LA TAXE SUR LA VALEUR AJOUTEE PREVUE AU, Article 22, p. 641-642",
+        "121",
+        "125 ter",
+        "247"
+      ]
+    },
+    {
+      "id": "fr-02",
+      "question": "Quelles opérations sont obligatoirement soumises à la TVA ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "89"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "recall@5": true
+      },
+      "found": [
+        "125 bis",
+        "107",
+        "119",
+        "115",
+        "89"
+      ]
+    },
+    {
+      "id": "fr-03",
+      "question": "Qui peut choisir d'être imposé à la TVA par option ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "90"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "recall@5": false
+      },
+      "found": [
+        "125 bis",
+        "107",
+        "101",
+        "117",
+        "115"
+      ]
+    },
+    {
+      "id": "fr-04",
+      "question": "Quelles opérations sont exonérées de TVA sans droit à déduction ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "91"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "recall@5": true
+      },
+      "found": [
+        "104",
+        "91",
+        "92",
+        "101",
+        "92"
+      ]
+    },
+    {
+      "id": "fr-05",
+      "question": "Quelles opérations sont exonérées de TVA avec droit à déduction ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "92"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "recall@5": true
+      },
+      "found": [
+        "104",
+        "91",
+        "92",
+        "101",
+        "92"
+      ]
+    },
+    {
+      "id": "fr-06",
+      "question": "À quel moment la TVA devient-elle exigible : quel est le fait générateur ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "95"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "recall@5": true
+      },
+      "found": [
+        "95",
+        "115",
+        "121",
+        "Annexes, DECRET N°2-06-574 DU 10 HIJA 1427 (31 DECEMBRE 2006) PRIS POUR L'APPLICATION DE LA TAXE SUR LA VALEUR AJOUTEE PREVUE AU, Article 26, p. 647-648",
+        "125"
+      ]
+    },
+    {
+      "id": "fr-07",
+      "question": "Dans quels cas peut-on demander le remboursement de la TVA ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "103",
+        "103 bis"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "recall@5": true
+      },
+      "found": [
+        "103",
+        "103 bis",
+        "Annexes, DECRET N°2-06-574 DU 10 HIJA 1427 (31 DECEMBRE 2006) PRIS POUR L'APPLICATION DE LA TAXE SUR LA VALEUR AJOUTEE PREVUE AU, Article 25, p. 646-647",
+        "247",
+        "Annexes, DECRET N°2-06-574 DU 10 HIJA 1427 (31 DECEMBRE 2006) PRIS POUR L'APPLICATION DE LA TAXE SUR LA VALEUR AJOUTEE PREVUE AU, Article 25, p. 644"
+      ]
+    },
+    {
+      "id": "fr-08",
+      "question": "Quelles opérations n'ouvrent pas droit à déduction de la TVA ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "106"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "recall@5": false
+      },
+      "found": [
+        "101",
+        "104",
+        "104",
+        "91",
+        "125 bis"
+      ]
+    },
+    {
+      "id": "fr-09",
+      "question": "Quand faut-il déposer la déclaration mensuelle de TVA ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "110"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "recall@5": true
+      },
+      "found": [
+        "110",
+        "107",
+        "108",
+        "176",
+        "113"
+      ]
+    },
+    {
+      "id": "fr-10",
+      "question": "Quels sont les taux de l'impôt sur les sociétés ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "19"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "recall@5": true
+      },
+      "found": [
+        "19",
+        "19",
+        "160 quater",
+        "Annexes, DECRET N°2-08-132 DU 3 JOUMADA II 1430 (28 MAI 2009) PRIS EN APPLICATION DES ARTICLES 6 ET 31 DU CODE GENERAL DES IMPOTS, Article 1, p. 667-668",
+        "2"
+      ]
+    },
+    {
+      "id": "fr-11",
+      "question": "Quelles charges ne sont pas déductibles du résultat fiscal d'une société ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "11"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "recall@5": true
+      },
+      "found": [
+        "11",
+        "10",
+        "10",
+        "35",
+        "10"
+      ]
+    },
+    {
+      "id": "fr-12",
+      "question": "Pendant combien de temps une société peut-elle reporter un déficit fiscal ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "12"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "recall@5": true
+      },
+      "found": [
+        "12",
+        "20",
+        "6",
+        "19",
+        "291"
+      ]
+    },
+    {
+      "id": "fr-13",
+      "question": "Quel est le barème de l'impôt sur le revenu ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "73"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "recall@5": true
+      },
+      "found": [
+        "73",
+        "42 bis",
+        "71",
+        "77",
+        "21"
+      ]
+    },
+    {
+      "id": "fr-14",
+      "question": "Quelles indemnités salariales sont exonérées de l'impôt sur le revenu ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "57"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "recall@5": true
+      },
+      "found": [
+        "57",
+        "56",
+        "58",
+        "86",
+        "57"
+      ]
+    },
+    {
+      "id": "fr-15",
+      "question": "Que peut-on déduire du revenu salarial brut imposable ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "59"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "recall@5": false
+      },
+      "found": [
+        "58",
+        "28",
+        "60",
+        "56",
+        "69"
+      ]
+    },
+    {
+      "id": "fr-16",
+      "question": "Comment calcule-t-on le profit foncier imposable ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "65"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "recall@5": false
+      },
+      "found": [
+        "234 quinquies",
+        "241 bis",
+        "161 quinquies",
+        "247",
+        "64"
+      ]
+    },
+    {
+      "id": "fr-17",
+      "question": "Comment est calculée la cotisation minimale ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "144"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "recall@5": true
+      },
+      "found": [
+        "144",
+        "144",
+        "173",
+        "296",
+        "170"
+      ]
+    },
+    {
+      "id": "fr-18",
+      "question": "Quelles mentions doivent figurer sur une facture ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "145"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "recall@5": true
+      },
+      "found": [
+        "145",
+        "145",
+        "Annexes, DECRET N°2-06-574 DU 10 HIJA 1427 (31 DECEMBRE 2006) PRIS POUR L'APPLICATION DE LA TAXE SUR LA VALEUR AJOUTEE PREVUE AU, Article 25, p. 644",
+        "145",
+        "Annexes, DECRET N°2-06-574 DU 10 HIJA 1427 (31 DECEMBRE 2006) PRIS POUR L'APPLICATION DE LA TAXE SUR LA VALEUR AJOUTEE PREVUE AU, Article 25, p. 644-646"
+      ]
+    },
+    {
+      "id": "fr-19",
+      "question": "Quelle sanction s'applique en cas de dépôt tardif d'une déclaration fiscale ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "184"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "recall@5": true
+      },
+      "found": [
+        "195",
+        "199 bis",
+        "279",
+        "196",
+        "184"
+      ]
+    },
+    {
+      "id": "fr-20",
+      "question": "Quelles majorations s'appliquent en cas de paiement tardif de l'impôt ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "208"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "recall@5": true
+      },
+      "found": [
+        "208",
+        "200",
+        "195",
+        "183",
+        "184"
+      ]
+    },
+    {
+      "id": "fr-21",
+      "question": "Combien de temps une entreprise doit-elle conserver ses documents comptables ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "211"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "recall@5": true
+      },
+      "found": [
+        "211",
+        "210",
+        "Annexes, DECRET N° 2-16-571 DU 8 CHAOUAL 1438 (3 JUILLET 2017) FIXANT LES MODALITES DE CONCLUSION D'ACCORD PREALABLE SUR LES PRIX DE TRANSFERT, Article 5, p. 695-696",
+        "212",
+        "214"
+      ]
+    },
+    {
+      "id": "fr-22",
+      "question": "Comment se déroule une vérification de comptabilité ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "212"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "recall@5": true
+      },
+      "found": [
+        "212",
+        "212",
+        "212",
+        "216",
+        "210"
+      ]
+    },
+    {
+      "id": "fr-23",
+      "question": "Quel est le délai de prescription en matière d'impôts ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "232"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "recall@5": true
+      },
+      "found": [
+        "232",
+        "239",
+        "232",
+        "232",
+        "232"
+      ]
+    },
+    {
+      "id": "fr-24",
+      "question": "Comment saisir la commission nationale du recours fiscal ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "226"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "recall@5": true
+      },
+      "found": [
+        "226",
+        "227",
+        "226",
+        "242",
+        "221"
+      ]
+    },
+    {
+      "id": "fr-25",
+      "question": "Que risque une entreprise qui ne mentionne pas l'ICE sur ses factures ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "198 ter"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "recall@5": false
+      },
+      "found": [
+        "145",
+        "Annexes, DECRET N° 2-16-571 DU 8 CHAOUAL 1438 (3 JUILLET 2017) FIXANT LES MODALITES DE CONCLUSION D'ACCORD PREALABLE SUR LES PRIX DE TRANSFERT, Article 5, p. 695-696",
+        "164",
+        "282",
+        "139"
+      ]
+    },
+    {
+      "id": "fr-26",
+      "question": "Quand l'auto-entrepreneur déclare-t-il son chiffre d'affaires ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "82 bis"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "recall@5": true
+      },
+      "found": [
+        "82 bis",
+        "184",
+        "176",
+        "Annexes, DECRET N° 2-08-124 DU 3 JOUMADA II 1430 (28 MAI 2009) DESIGNANT LES PROFESSIONS ET ACTIVITES EXCLUES DU REGIME DE LA CONTRIBUTION PROFESSIONNELLE UNIQUE, Article 1, p. 662-664",
+        "169"
+      ]
+    },
+    {
+      "id": "fr-27",
+      "question": "Quel est le tarif de la taxe spéciale annuelle sur les véhicules ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "262"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "recall@5": false
+      },
+      "found": [
+        "259",
+        "263",
+        "252",
+        "252",
+        "Annexes, ARRETE DU MINISTRE DE L'ECONOMIE ET DES FINANCES N° 4001-15 DU 9 RABII I 1437 (21 DECEMBRE 2015), FIXANT LES MODALITES DE RECOUVREMENT DE LA TAXE SPECIALE ANNUELLE SUR LES VEHICULES AUTOMOBILES POUR L, p. 735"
+      ]
+    },
+    {
+      "id": "fr-28",
+      "question": "Dans quel délai un acte doit-il être enregistré ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "128"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "recall@5": false
+      },
+      "found": [
+        "138",
+        "126",
+        "134",
+        "137",
+        "137"
+      ]
+    },
+    {
+      "id": "ar-01",
+      "question": "ما هو السعر العادي للضريبة على القيمة المضافة؟",
+      "language": "ar",
+      "edition_year": 2026,
+      "expected_articles": [
+        "99"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "recall@5": false
+      },
+      "found": [
+        "Annexes, TABLEAU RELATIF AUX CŒFFICIENTS DE REEVALUATION DU PROFIT FONCIER FIXES PAR ARRETES DU MINISTRE DE L'ÉCONOMIE ET DES FINANCES POUR LES ANNEES 2015 A 2025, p. 740-742",
+        "70 bis",
+        "27",
+        "92",
+        "154 quater"
+      ]
+    },
+    {
+      "id": "ar-02",
+      "question": "ما هي أسعار الضريبة على الشركات؟",
+      "language": "ar",
+      "edition_year": 2026,
+      "expected_articles": [
+        "19"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "recall@5": false
+      },
+      "found": [
+        "Annexes, TABLEAU RELATIF AUX CŒFFICIENTS DE REEVALUATION DU PROFIT FONCIER FIXES PAR ARRETES DU MINISTRE DE L'ÉCONOMIE ET DES FINANCES POUR LES ANNEES 2015 A 2025, p. 740-742",
+        "70 bis",
+        "27",
+        "92",
+        "154 quater"
+      ]
+    },
+    {
+      "id": "ar-03",
+      "question": "كيف يتم حساب الحد الأدنى للضريبة؟",
+      "language": "ar",
+      "edition_year": 2026,
+      "expected_articles": [
+        "144"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "recall@5": false
+      },
+      "found": [
+        "Annexes, TABLEAU RELATIF AUX CŒFFICIENTS DE REEVALUATION DU PROFIT FONCIER FIXES PAR ARRETES DU MINISTRE DE L'ÉCONOMIE ET DES FINANCES POUR LES ANNEES 2015 A 2025, p. 740-742",
+        "70 bis",
+        "27",
+        "92",
+        "154 quater"
+      ]
+    },
+    {
+      "id": "ar-04",
+      "question": "كم مدة الاحتفاظ بالوثائق المحاسبية؟",
+      "language": "ar",
+      "edition_year": 2026,
+      "expected_articles": [
+        "211"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "recall@5": false
+      },
+      "found": [
+        "Annexes, TABLEAU RELATIF AUX CŒFFICIENTS DE REEVALUATION DU PROFIT FONCIER FIXES PAR ARRETES DU MINISTRE DE L'ÉCONOMIE ET DES FINANCES POUR LES ANNEES 2015 A 2025, p. 740-742",
+        "70 bis",
+        "27",
+        "92",
+        "154 quater"
+      ]
+    },
+    {
+      "id": "en-01",
+      "question": "What are the corporate income tax rates in Morocco?",
+      "language": "en",
+      "edition_year": 2026,
+      "expected_articles": [
+        "19"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "recall@5": false
+      },
+      "found": [
+        "291",
+        "104",
+        "Annexes, DECRET N°2-06-574 DU 10 HIJA 1427 (31 DECEMBRE 2006) PRIS POUR L'APPLICATION DE LA TAXE SUR LA VALEUR AJOUTEE PREVUE AU, Article 16 ter, p. 633-634",
+        "295",
+        "95"
+      ]
+    },
+    {
+      "id": "en-02",
+      "question": "Which transactions are exempt from VAT with the right to deduct?",
+      "language": "en",
+      "edition_year": 2026,
+      "expected_articles": [
+        "92"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "recall@5": false
+      },
+      "found": [
+        "193",
+        "104",
+        "204 bis",
+        "105",
+        "104"
+      ]
+    },
+    {
+      "id": "en-03",
+      "question": "How long can a company carry forward a tax loss?",
+      "language": "en",
+      "edition_year": 2026,
+      "expected_articles": [
+        "12"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "recall@5": false
+      },
+      "found": [
+        "295",
+        "286",
+        "247",
+        "Annexes, ARRETE DU MINISTRE DE L'ECONOMIE ET DES FINANCES N° 1167-14 DU 7 JOUMADA II 1435 (7 AVRIL 2014) RELATIF AU PLAN D'EPARGNE ENTREPRISE, Article 5, p. 732-733",
+        "54"
+      ]
+    }
+  ]
+}

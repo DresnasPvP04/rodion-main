@@ -1,0 +1,28 @@
+# VAT rates, by period of validity.
+#
+# Drafted by the implementing agent from the ingested text (see `source`), therefore
+# `verified: false`. To verify an entry: open the source page, compare, then set `verified: true`,
+# `verified_by` and `verified_on`. Nobody else (and no program) sets these three fields.
+#
+# `page` is the page of the PDF file, not the printed page number (which is one higher in the CGI).
+# Write rates as quoted strings: "20", not 20.
+rules:
+  - id: vat_rates_2026
+    kind: vat_rates
+    description: Taux de la taxe sur la valeur ajoutée en vigueur à compter du 1er janvier 2026
+    rates_percent: ["20", "10"]
+    effective_from: 2026-01-01
+    effective_to: null
+    source:
+      document: CGI
+      edition: 2026
+      article: "99"
+      page: 178
+    note: >-
+      L'article 99 fixe deux taux (A.- 20 % ; B.- 10 %). Les dispositions transitoires de
+      l'article 247-XXXXI (p. 479 à 481 du PDF) prévoyaient d'autres taux jusqu'au
+      31 décembre 2025 ; toutes rejoignent 20 % ou 10 % au plus tard le 1er janvier 2026.
+      Les dates antérieures à 2026 ne sont pas couvertes par cette règle.
+    verified: false
+    verified_by: null
+    verified_on: null

@@ -1,0 +1,61 @@
+# Local environment. Host ports are unusual on purpose, to live beside other projects.
+name: fiscal-ai
+
+services:
+  postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: fiscal
+      POSTGRES_PASSWORD: fiscal
+      POSTGRES_DB: fiscal
+    ports: ["127.0.0.1:5442:5432"]
+    volumes: ["postgres-data:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U fiscal"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+  qdrant:
+    image: qdrant/qdrant:v1.20.4
+    ports: ["127.0.0.1:6343:6333"]
+    volumes: ["qdrant-data:/qdrant/storage"]
+
+  api:
+    build: ./backend
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql+asyncpg://fiscal:fiscal@postgres:5432/fiscal
+      QDRANT_URL: http://qdrant:6333
+      LOCAL_STORAGE_PATH: /data/storage
+      EMBEDDING_CACHE_PATH: /data/embedding-cache.sqlite
+      PORT: "8000"
+    command: ["sh", "-c", "alembic upgrade head && exec python -m app.serve"]
+    ports: ["127.0.0.1:8000:8000"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://localhost:8000/ready')"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    volumes:
+      - storage-data:/data
+      - ./corpus:/corpus:ro
+    depends_on:
+      postgres: { condition: service_healthy }
+      qdrant: { condition: service_started }
+
+  web:
+    build:
+      context: ./frontend
+      args:
+        VITE_API_URL: http://localhost:8000
+    environment:
+      PORT: "8080"
+    ports: ["127.0.0.1:8080:8080"]
+    depends_on:
+      api: { condition: service_healthy }
+
+volumes:
+  postgres-data:
+  qdrant-data:
+  storage-data:

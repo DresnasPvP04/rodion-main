@@ -1,0 +1,23 @@
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+
+# Frontend
+node_modules/
+dist/
+playwright-report/
+test-results/
+
+# Local data. The corpus is a public document, but it is large: see corpus/README.md.
+data/
+corpus/*.pdf
+samples/
+.vscode/
+.idea/
+.DS_Store

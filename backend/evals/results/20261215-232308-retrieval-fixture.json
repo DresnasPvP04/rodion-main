@@ -1,0 +1,113 @@
+{
+  "suite": "retrieval",
+  "date": "2026-12-15T23:23:06+00:00",
+  "model": "fake (simulated)",
+  "embeddings": "fake (word hashes, no semantics)",
+  "corpus": "fixture",
+  "dataset": "fixture.jsonl",
+  "label": "Fictitious corpus: this tests the machinery, not whether answers are right.",
+  "metrics": {
+    "recall@5": {
+      "passed": 4,
+      "count": 4
+    }
+  },
+  "rows": [
+    {
+      "id": "fx-01",
+      "question": "Quelles licornes sont exonérées de la taxe fictive ?",
+      "language": "fr",
+      "edition_year": 1999,
+      "expected_articles": [
+        "9001 bis"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "recall@5": true
+      },
+      "found": [
+        "9001 bis",
+        "1",
+        "9001",
+        "Annexes, DECRET FICTIF N° 0-00-000 RELATIF AUX LICORNES, Article 9001, p. 8",
+        "9002"
+      ]
+    },
+    {
+      "id": "fx-02",
+      "question": "Quel est le tarif de la taxe sur les dragons selon leur taille ?",
+      "language": "fr",
+      "edition_year": 1999,
+      "expected_articles": [
+        "9003"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "recall@5": true
+      },
+      "found": [
+        "9003",
+        "9004",
+        "9004",
+        "9001",
+        "9001 bis"
+      ]
+    },
+    {
+      "id": "fx-03",
+      "question": "Quelles sont les obligations des gardiens de dragons ?",
+      "language": "fr",
+      "edition_year": 1999,
+      "expected_articles": [
+        "9004"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "recall@5": true
+      },
+      "found": [
+        "9004",
+        "9004",
+        "9003",
+        "9001",
+        "9001 bis"
+      ]
+    },
+    {
+      "id": "fx-06",
+      "question": "Quelle est la définition d'une licorne ?",
+      "language": "fr",
+      "edition_year": 1999,
+      "expected_articles": [
+        "1"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "recall@5": true
+      },
+      "found": [
+        "1",
+        "9001 bis",
+        "9001",
+        "Annexes, DECRET FICTIF N° 0-00-000 RELATIF AUX LICORNES, Article 9001, p. 8",
+        "9002"
+      ]
+    }
+  ]
+}

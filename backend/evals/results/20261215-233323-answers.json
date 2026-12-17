@@ -1,0 +1,1670 @@
+{
+  "suite": "answers",
+  "date": "2026-12-15T23:31:27+00:00",
+  "model": "fake (simulated)",
+  "embeddings": "fake (word hashes, no semantics)",
+  "corpus": "loaded corpus",
+  "dataset": "cgi_2026_draft.jsonl",
+  "label": "**DRAFT RUN: no row has been verified by a person. Not a reportable result.**",
+  "metrics": {
+    "citation validity": {
+      "passed": 43,
+      "count": 43
+    },
+    "retrieval call rate": {
+      "passed": 40,
+      "count": 40
+    },
+    "citation correctness": {
+      "passed": 23,
+      "count": 40
+    },
+    "abstention": {
+      "passed": 3,
+      "count": 6
+    }
+  },
+  "rows": [
+    {
+      "id": "fr-01",
+      "question": "Quel est le taux normal de la TVA ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "99"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "citation validity": true,
+        "retrieval call rate": true,
+        "citation correctness": true
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nPassages trouvés :\n\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 99, p. 178 : « Le taux de la taxe sur la valeur ajoutée est fixé à : A.- 20 % ; B.- 10 % :… » [S1]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), Annexes, DECRET N°2-06-574 DU 10 HIJA 1427 (31 DECEMBRE 2006) PRIS POUR L'APPLICATION DE LA TAXE SUR LA VALEUR AJOUTEE PREVUE AU, Article 22, p. 641-642 : « Ce dépôt est effectué dans un délai n'excédant pas l'année suivant le trimestre pour lequel la restitution est demandée. Le montant à restituer est égal au montant global de la taxe initialement payé au titre des achats … » [S2]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 121, p. 205-206 : « Le fait générateur de la taxe sur la valeur ajoutée est constitué, à l'importation, par le dédouanement des marchandises. Le taux de la taxe est fixé à 20 % ad valorem. Ce taux est fixé à 10 %: • pour les produits énumér… » [S3]",
+      "error": null,
+      "tools": [
+        {
+          "tool": "search_fiscal_law",
+          "arguments": {
+            "query": "Quel est le taux normal de la TVA ?"
+          },
+          "status": "ok",
+          "error_code": null
+        }
+      ],
+      "cited": [
+        "121",
+        "99"
+      ],
+      "invalid_markers": []
+    },
+    {
+      "id": "fr-02",
+      "question": "Quelles opérations sont obligatoirement soumises à la TVA ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "89"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "citation validity": true,
+        "retrieval call rate": true,
+        "citation correctness": false
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nPassages trouvés :\n\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 125 bis, p. 219 : « Les opérations de vente et de livraison de biens d'occasion sont soumises à la taxe sur la valeur ajoutée dans les conditions prévues à l'article 96 ci-dessus. Par biens d'occasion, on entend les biens meubles corporels … » [S1]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 107, p. 195 : « I.- La taxe sur la valeur ajoutée est due par les personnes qui réalisent les opérations situées obligatoirement ou par option dans le champ d'application de la taxe. L'imposition des contribuables s'effectue soit sous l… » [S2]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 119, p. 205 : « I.- Les personnes effectuant les opérations soumises à la taxe sur la valeur ajoutée sont tenues de délivrer à leurs acheteurs ou clients passibles de ladite taxe des factures établies conformément aux dispositions de l'… » [S3]",
+      "error": null,
+      "tools": [
+        {
+          "tool": "search_fiscal_law",
+          "arguments": {
+            "query": "Quelles opérations sont obligatoirement soumises à la TVA ?"
+          },
+          "status": "ok",
+          "error_code": null
+        }
+      ],
+      "cited": [
+        "107",
+        "119",
+        "125 bis"
+      ],
+      "invalid_markers": []
+    },
+    {
+      "id": "fr-03",
+      "question": "Qui peut choisir d'être imposé à la TVA par option ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "90"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "citation validity": true,
+        "retrieval call rate": true,
+        "citation correctness": false
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nPassages trouvés :\n\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 125 bis-II, p. 219-221 : « II.- Régime de la marge 1°- Définition Les opérations de vente et de livraison de biens d'occasion réalisées par des commerçants, sont soumises à la taxe sur la valeur ajoutée selon la marge déterminée par la différence … » [S1]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 107, p. 195 : « I.- La taxe sur la valeur ajoutée est due par les personnes qui réalisent les opérations situées obligatoirement ou par option dans le champ d'application de la taxe. L'imposition des contribuables s'effectue soit sous l… » [S2]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 101, p. 184-185 : « 1°- La taxe sur la valeur ajoutée qui a grevé les éléments du prix d'une opération imposable est déductible de la taxe sur la valeur ajoutée applicable à cette opération. Les assujettis opèrent globalement l'imputation d… » [S3]",
+      "error": null,
+      "tools": [
+        {
+          "tool": "search_fiscal_law",
+          "arguments": {
+            "query": "Qui peut choisir d'être imposé à la TVA par option ?"
+          },
+          "status": "ok",
+          "error_code": null
+        }
+      ],
+      "cited": [
+        "101",
+        "107",
+        "125 bis"
+      ],
+      "invalid_markers": []
+    },
+    {
+      "id": "fr-04",
+      "question": "Quelles opérations sont exonérées de TVA sans droit à déduction ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "91"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "citation validity": true,
+        "retrieval call rate": true,
+        "citation correctness": true
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nPassages trouvés :\n\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 104-I, p. 189-190 : « I.- Détermination du droit à déduction ou remboursement La déduction ou le remboursement sont admis jusqu'à concurrence : a) de la taxe dont le paiement à l'importation peut être justifié pour les importations directes ;… » [S1]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 91-XI, p. 153 : « XI.- Les redevances et droits de licence inclus dans la base d'imposition de la taxe sur la valeur ajoutée à l'importation. Cette exonération est accordée dans la limite du montant de la taxe sur la valeur ajoutée acquit… » [S2]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 92-I-4°, p. 155 : « 4°- les engrais. Par engrais, il faut entendre les matières d'origine minérale, chimique, végétale ou animale, simples ou mélangées entre elles, utilisées pour fertiliser le sol. L'exonération s'applique également aux mé… » [S3]",
+      "error": null,
+      "tools": [
+        {
+          "tool": "search_fiscal_law",
+          "arguments": {
+            "query": "Quelles opérations sont exonérées de TVA sans droit à déduction ?"
+          },
+          "status": "ok",
+          "error_code": null
+        }
+      ],
+      "cited": [
+        "104",
+        "91",
+        "92"
+      ],
+      "invalid_markers": []
+    },
+    {
+      "id": "fr-05",
+      "question": "Quelles opérations sont exonérées de TVA avec droit à déduction ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "92"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "citation validity": true,
+        "retrieval call rate": true,
+        "citation correctness": true
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nPassages trouvés :\n\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 104-I, p. 189-190 : « I.- Détermination du droit à déduction ou remboursement La déduction ou le remboursement sont admis jusqu'à concurrence : a) de la taxe dont le paiement à l'importation peut être justifié pour les importations directes ;… » [S1]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 91-XI, p. 153 : « XI.- Les redevances et droits de licence inclus dans la base d'imposition de la taxe sur la valeur ajoutée à l'importation. Cette exonération est accordée dans la limite du montant de la taxe sur la valeur ajoutée acquit… » [S2]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 92-I-4°, p. 155 : « 4°- les engrais. Par engrais, il faut entendre les matières d'origine minérale, chimique, végétale ou animale, simples ou mélangées entre elles, utilisées pour fertiliser le sol. L'exonération s'applique également aux mé… » [S3]",
+      "error": null,
+      "tools": [
+        {
+          "tool": "search_fiscal_law",
+          "arguments": {
+            "query": "Quelles opérations sont exonérées de TVA avec droit à déduction ?"
+          },
+          "status": "ok",
+          "error_code": null
+        }
+      ],
+      "cited": [
+        "104",
+        "91",
+        "92"
+      ],
+      "invalid_markers": []
+    },
+    {
+      "id": "fr-06",
+      "question": "À quel moment la TVA devient-elle exigible : quel est le fait générateur ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "95"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "citation validity": true,
+        "retrieval call rate": true,
+        "citation correctness": true
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nPassages trouvés :\n\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 95, p. 174-175 : « Le fait générateur de la taxe sur la valeur ajoutée est constitué par l'encaissement total ou partiel du prix des marchandises, des travaux ou des services. Toutefois, les contribuables qui en font la déclaration avant l… » [S1]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 115, p. 200 : « Toute personne n'ayant pas d'établissement au Maroc et y effectuant des opérations imposables au profit d'un client établi au Maroc, doit accréditer auprès de l'administration fiscale un représentant domicilié au Maroc q… » [S2]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 121, p. 205-206 : « Le fait générateur de la taxe sur la valeur ajoutée est constitué, à l'importation, par le dédouanement des marchandises. Le taux de la taxe est fixé à 20 % ad valorem. Ce taux est fixé à 10 %: • pour les produits énumér… » [S3]",
+      "error": null,
+      "tools": [
+        {
+          "tool": "search_fiscal_law",
+          "arguments": {
+            "query": "À quel moment la TVA devient-elle exigible : quel est le fait générateur ?"
+          },
+          "status": "ok",
+          "error_code": null
+        }
+      ],
+      "cited": [
+        "115",
+        "121",
+        "95"
+      ],
+      "invalid_markers": []
+    },
+    {
+      "id": "fr-07",
+      "question": "Dans quels cas peut-on demander le remboursement de la TVA ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "103",
+        "103 bis"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "citation validity": true,
+        "retrieval call rate": true,
+        "citation correctness": true
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nPassages trouvés :\n\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 103-6°, p. 187-188 : « 6°- Dans le cas de crédit de taxe résultant de l'application de la retenue à la source prévue à l'article 117 (IV et V) ci-dessous selon les modalités prévues par voie réglementaire. Les remboursements de taxe prévus aux… » [S1]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 103 bis, p. 188-189 : « Les assujettis à la taxe sur la valeur ajoutée bénéficiant du droit à déduction, à l'exclusion des établissements et entreprises publics, dont les déclarations du chiffre d'affaires ont fait apparaitre un crédit de taxe … » [S2]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), Annexes, DECRET N°2-06-574 DU 10 HIJA 1427 (31 DECEMBRE 2006) PRIS POUR L'APPLICATION DE LA TAXE SUR LA VALEUR AJOUTEE PREVUE AU, Article 25, p. 646-647 : « III.- La demande de remboursement visée à l'article 103-3° du code précité doit être établie dans les conditions prévues aux 1° et 2° du I ci-dessus et les remboursements demandés sont liquidés à concurrence du montant d… » [S3]",
+      "error": null,
+      "tools": [
+        {
+          "tool": "search_fiscal_law",
+          "arguments": {
+            "query": "Dans quels cas peut-on demander le remboursement de la TVA ?"
+          },
+          "status": "ok",
+          "error_code": null
+        }
+      ],
+      "cited": [
+        "103",
+        "103 bis"
+      ],
+      "invalid_markers": []
+    },
+    {
+      "id": "fr-08",
+      "question": "Quelles opérations n'ouvrent pas droit à déduction de la TVA ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "106"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "citation validity": true,
+        "retrieval call rate": true,
+        "citation correctness": false
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nPassages trouvés :\n\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 101, p. 184-185 : « 1°- La taxe sur la valeur ajoutée qui a grevé les éléments du prix d'une opération imposable est déductible de la taxe sur la valeur ajoutée applicable à cette opération. Les assujettis opèrent globalement l'imputation d… » [S1]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 104-I, p. 189-190 : « I.- Détermination du droit à déduction ou remboursement La déduction ou le remboursement sont admis jusqu'à concurrence : a) de la taxe dont le paiement à l'importation peut être justifié pour les importations directes ;… » [S2]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 104-II, p. 191-192 : « II.- Régularisation de la déduction portant sur les biens immobilisés 1°-Régularisation suite à variation du prorata En ce qui concerne les biens inscrits dans un compte d'immobilisation visés à l'article 102 ci-dessus, … » [S3]",
+      "error": null,
+      "tools": [
+        {
+          "tool": "search_fiscal_law",
+          "arguments": {
+            "query": "Quelles opérations n'ouvrent pas droit à déduction de la TVA ?"
+          },
+          "status": "ok",
+          "error_code": null
+        }
+      ],
+      "cited": [
+        "101",
+        "104"
+      ],
+      "invalid_markers": []
+    },
+    {
+      "id": "fr-09",
+      "question": "Quand faut-il déposer la déclaration mensuelle de TVA ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "110"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "citation validity": true,
+        "retrieval call rate": true,
+        "citation correctness": true
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nPassages trouvés :\n\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 110, p. 196 : « Les contribuables imposés sous le régime de la déclaration mensuelle doivent déposer avant le vingt (20) de chaque mois auprès du receveur de l'administration fiscale, une déclaration du chiffre d'affaires réalisé au cou… » [S1]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 107, p. 195 : « I.- La taxe sur la valeur ajoutée est due par les personnes qui réalisent les opérations situées obligatoirement ou par option dans le champ d'application de la taxe. L'imposition des contribuables s'effectue soit sous l… » [S2]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 108, p. 195-196 : « I.- Déclaration mensuelle Sont obligatoirement imposés sous le régime de la déclaration mensuelle : - les contribuables dont le chiffre d'affaires taxable réalisé au cours de l'année écoulée atteint ou dépasse un million… » [S3]",
+      "error": null,
+      "tools": [
+        {
+          "tool": "search_fiscal_law",
+          "arguments": {
+            "query": "Quand faut-il déposer la déclaration mensuelle de TVA ?"
+          },
+          "status": "ok",
+          "error_code": null
+        }
+      ],
+      "cited": [
+        "107",
+        "108",
+        "110"
+      ],
+      "invalid_markers": []
+    },
+    {
+      "id": "fr-10",
+      "question": "Quels sont les taux de l'impôt sur les sociétés ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "19"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "citation validity": true,
+        "retrieval call rate": true,
+        "citation correctness": true
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nPassages trouvés :\n\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 19, p. 50-51 : « C.- 40%, en ce qui concerne les établissements de crédit et organismes assimilés, Bank Al Maghrib, la Caisse de dépôt et de gestion et les entreprises d'assurances et de réassurance. Toutefois, sont exclues de l'applicat… » [S1]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 19-IV, p. 51-52 : « IV.- Taux de l'impôt retenu à la source Les taux de l'impôt sur les sociétés retenu à la source sont fixés à : A. - 5% du montant des rémunérations visées à l'article 15 bis ci-dessus et des produits de location visés à … » [S2]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 160 quater, p. 296-297 : « Les personnes intervenant dans le paiement des montants versés aux personnes physiques en exécution d'une décision judiciaire ayant force de chose jugée, en cas d'expropriation pour cause d'utilité publique ou qui résult… » [S3]",
+      "error": null,
+      "tools": [
+        {
+          "tool": "search_fiscal_law",
+          "arguments": {
+            "query": "Quels sont les taux de l'impôt sur les sociétés ?"
+          },
+          "status": "ok",
+          "error_code": null
+        }
+      ],
+      "cited": [
+        "160 quater",
+        "19"
+      ],
+      "invalid_markers": []
+    },
+    {
+      "id": "fr-11",
+      "question": "Quelles charges ne sont pas déductibles du résultat fiscal d'une société ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "11"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "citation validity": true,
+        "retrieval call rate": true,
+        "citation correctness": true
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nPassages trouvés :\n\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 11, p. 41-42 : « I.- Ne sont pas déductibles du résultat fiscal les amendes, pénalités et majorations de toute nature mises à la charge des entreprises pour infractions aux dispositions législatives ou réglementaires, notamment à celles … » [S1]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 10, p. 38-39 : « II.- Les charges financières constituées par : A- les charges d'intérêts Ces charges comprennent : 1°- les intérêts constatés ou facturés par des tiers ou par des organismes agréés en rémunération d'opérations de crédit … » [S2]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 10, p. 32 : « Les charges déductibles au sens de l'article 8 ci-dessus comprennent : I.- Les charges d'exploitation constituées par : A- les achats de marchandises revendus en l'état et les achats consommés de matières et fournitures … » [S3]",
+      "error": null,
+      "tools": [
+        {
+          "tool": "search_fiscal_law",
+          "arguments": {
+            "query": "Quelles charges ne sont pas déductibles du résultat fiscal d'une société ?"
+          },
+          "status": "ok",
+          "error_code": null
+        }
+      ],
+      "cited": [
+        "10",
+        "11"
+      ],
+      "invalid_markers": []
+    },
+    {
+      "id": "fr-12",
+      "question": "Pendant combien de temps une société peut-elle reporter un déficit fiscal ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "12"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "citation validity": true,
+        "retrieval call rate": true,
+        "citation correctness": true
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nPassages trouvés :\n\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 12, p. 42-43 : « Le déficit d'un exercice comptable peut être déduit du bénéfice de l'exercice comptable suivant. A défaut de bénéfice ou en cas de bénéfice insuffisant pour que la déduction puisse être opérée en totalité ou en partie, l… » [S1]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 20, p. 54 : « III.- Les sociétés non résidentes, n'ayant pas d'établissement au Maroc, sont tenues de déposer une déclaration du résultat fiscal au titre des plus-values résultant des cessions d'immeubles et des valeurs mobilières réa… » [S2]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 6-III, p. 22-23 : « III- REDUCTION D'IMPOT EN FAVEUR DES SOCIETES DONT LES TITRES SONT INTRODUITS EN BOURSE 1- Les sociétés qui introduisent leurs titres à la bourse des valeurs, par ouverture ou augmentation du capital, bénéficient d'une r… » [S3]",
+      "error": null,
+      "tools": [
+        {
+          "tool": "search_fiscal_law",
+          "arguments": {
+            "query": "Pendant combien de temps une société peut-elle reporter un déficit fiscal ?"
+          },
+          "status": "ok",
+          "error_code": null
+        }
+      ],
+      "cited": [
+        "12",
+        "20",
+        "6"
+      ],
+      "invalid_markers": []
+    },
+    {
+      "id": "fr-13",
+      "question": "Quel est le barème de l'impôt sur le revenu ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "73"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "citation validity": true,
+        "retrieval call rate": true,
+        "citation correctness": true
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nPassages trouvés :\n\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 73-I, p. 118 : « I.- Barème de calcul Le barème de calcul de l'impôt sur le revenu est fixé comme suit : - la tranche du revenu allant jusqu'à 40 000 dirhams est exonérée ; - 10% pour la tranche du revenu allant de 40.001 à 60.000 dirham… » [S1]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 42 bis, p. 75-76 : « Les personnes physiques exerçant une activité professionnelle, à titre individuel en tant qu'auto-entrepreneurs conformément à la législation et la réglementation en vigueur, sont soumises à l'impôt sur le revenu en appl… » [S2]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 71, p. 117 : « L'impôt sur le revenu est établi chaque année en raison du revenu global acquis par le contribuable au cours de l'année précédente. Toutefois, pour les revenus salariaux et assimilés visés à l'article 22-3° ci-dessus, l'… » [S3]",
+      "error": null,
+      "tools": [
+        {
+          "tool": "search_fiscal_law",
+          "arguments": {
+            "query": "Quel est le barème de l'impôt sur le revenu ?"
+          },
+          "status": "ok",
+          "error_code": null
+        }
+      ],
+      "cited": [
+        "42 bis",
+        "71",
+        "73"
+      ],
+      "invalid_markers": []
+    },
+    {
+      "id": "fr-14",
+      "question": "Quelles indemnités salariales sont exonérées de l'impôt sur le revenu ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "57"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "citation validity": true,
+        "retrieval call rate": true,
+        "citation correctness": true
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nPassages trouvés :\n\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 57, p. 88-90 : « Sont exonérés de l'impôt : 1°- les indemnités destinées à couvrir des frais engagés dans l'exercice de la fonction ou de l'emploi, dans la mesure où elles sont justifiées, qu'elles soient remboursées sur états ou attribu… » [S1]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 56, p. 88 : « Sont considérés comme revenus salariaux pour l'application de l'impôt sur le revenu : - les traitements ; - les indemnités et émoluments ; - les salaires ; - les allocations spéciales, remboursements forfaitaires de frai… » [S2]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 58-I, p. 94 : « I.- Cas général : Le montant du revenu net imposable est obtenu en déduisant des sommes brutes payées au titre des revenus et avantages énumérés à l'article 56 ci-dessus : - les éléments exonérés en vertu de l'article 57… » [S3]",
+      "error": null,
+      "tools": [
+        {
+          "tool": "search_fiscal_law",
+          "arguments": {
+            "query": "Quelles indemnités salariales sont exonérées de l'impôt sur le revenu ?"
+          },
+          "status": "ok",
+          "error_code": null
+        }
+      ],
+      "cited": [
+        "56",
+        "57",
+        "58"
+      ],
+      "invalid_markers": []
+    },
+    {
+      "id": "fr-15",
+      "question": "Que peut-on déduire du revenu salarial brut imposable ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "59"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "citation validity": true,
+        "retrieval call rate": true,
+        "citation correctness": false
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nPassages trouvés :\n\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 58-I, p. 94 : « I.- Cas général : Le montant du revenu net imposable est obtenu en déduisant des sommes brutes payées au titre des revenus et avantages énumérés à l'article 56 ci-dessus : - les éléments exonérés en vertu de l'article 57… » [S1]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 28-III, p. 62-63 : « III.-A.-Dans la limite de 10% du revenu global imposable, les primes ou cotisations se rapportant aux contrats individuels ou collectifs d'assurance retraite d'une durée égale au moins à huit (8) ans souscrits auprès des… » [S2]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 60, p. 99-100 : « I.- Pour la détermination du revenu net imposable en matière de pensions et rentes viagères, il est appliqué sur le montant brut imposable desdites pensions et rentes, déduction faite, le cas échéant, des cotisations et … » [S3]",
+      "error": null,
+      "tools": [
+        {
+          "tool": "search_fiscal_law",
+          "arguments": {
+            "query": "Que peut-on déduire du revenu salarial brut imposable ?"
+          },
+          "status": "ok",
+          "error_code": null
+        }
+      ],
+      "cited": [
+        "28",
+        "58",
+        "60"
+      ],
+      "invalid_markers": []
+    },
+    {
+      "id": "fr-16",
+      "question": "Comment calcule-t-on le profit foncier imposable ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "65"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "citation validity": true,
+        "retrieval call rate": true,
+        "citation correctness": false
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nPassages trouvés :\n\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 234 quinquies, p. 436-437 : « Les contribuables soumis à l'impôt sur le revenu au titre des profits fonciers peuvent demander à l'administration fiscale un avis préalable concernant les éléments de détermination du profit foncier net imposable et le … » [S1]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 241 bis-I, p. 442 : « I.- Restitution en matière d'impôt retenu à la source Lorsque le montant des retenues effectuées à la source et versées au Trésor par les personnes visées aux articles 156, 157-I, 159-II et 160 bis ci-dessus, excède celu… » [S2]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 161 quinquies, p. 309-310 : « - le montant de l'impôt objet de sursis du paiement déterminé sur la base du montant global des plus-values réalisées au titre de l'exercice, calculé au taux en vigueur au titre de cet exercice, - et éventuellement, le n… » [S3]",
+      "error": null,
+      "tools": [
+        {
+          "tool": "search_fiscal_law",
+          "arguments": {
+            "query": "Comment calcule-t-on le profit foncier imposable ?"
+          },
+          "status": "ok",
+          "error_code": null
+        }
+      ],
+      "cited": [
+        "161 quinquies",
+        "234 quinquies",
+        "241 bis"
+      ],
+      "invalid_markers": []
+    },
+    {
+      "id": "fr-17",
+      "question": "Comment est calculée la cotisation minimale ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "144"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "citation validity": true,
+        "retrieval call rate": true,
+        "citation correctness": true
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nPassages trouvés :\n\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 144-I, p. 267-268 : « I.- Cotisation minimale en matière d'impôt sur les sociétés et d'impôt sur le revenu au titre des revenus professionnels et agricoles A.- Définition La cotisation minimale est un minimum d'imposition que les contribuable… » [S1]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 144, p. 268-270 : « D.- Taux de la cotisation minimale Le taux de la cotisation minimale est fixé à : - 0,25% ; - 0,15% pour les opérations effectuées par les entreprises commerciales au titre des ventes portant sur : - les produits pétroli… » [S2]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 173-III-B, p. 327-328 : « B- le versement spontané, auprès du receveur de l'administration fiscale, d'un acompte provisionnel, par procédé électronique avant l'expiration du mois suivant l'exercice concerné. Le montant de l'acompte provisionnel e… » [S3]",
+      "error": null,
+      "tools": [
+        {
+          "tool": "search_fiscal_law",
+          "arguments": {
+            "query": "Comment est calculée la cotisation minimale ?"
+          },
+          "status": "ok",
+          "error_code": null
+        }
+      ],
+      "cited": [
+        "144",
+        "173"
+      ],
+      "invalid_markers": []
+    },
+    {
+      "id": "fr-18",
+      "question": "Quelles mentions doivent figurer sur une facture ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "145"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "citation validity": true,
+        "retrieval call rate": true,
+        "citation correctness": true
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nPassages trouvés :\n\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 145, p. 270-272 : « I.- Les contribuables doivent tenir une comptabilité conformément à la législation et la réglementation en vigueur, de manière à permettre à l'administration d'exercer les contrôles prévus par le présent code. Les contri… » [S1]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 145, p. 272 : « IV.- Les cliniques et établissements assimilés sont tenus de délivrer à leurs patients des factures comportant le montant global des honoraires et autres rémunérations de même nature qui leur sont versés par lesdits pati… » [S2]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), Annexes, DECRET N°2-06-574 DU 10 HIJA 1427 (31 DECEMBRE 2006) PRIS POUR L'APPLICATION DE LA TAXE SUR LA VALEUR AJOUTEE PREVUE AU, Article 25, p. 644 : « I.- La demande du remboursement visé au 1° de l'article 103 du code général des impôts, doit être formulée sur ou d'après un imprimé établi par l'administration : A-Procédure normale de remboursement La demande de rembou… » [S3]",
+      "error": null,
+      "tools": [
+        {
+          "tool": "search_fiscal_law",
+          "arguments": {
+            "query": "Quelles mentions doivent figurer sur une facture ?"
+          },
+          "status": "ok",
+          "error_code": null
+        }
+      ],
+      "cited": [
+        "145"
+      ],
+      "invalid_markers": []
+    },
+    {
+      "id": "fr-19",
+      "question": "Quelle sanction s'applique en cas de dépôt tardif d'une déclaration fiscale ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "184"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "citation validity": true,
+        "retrieval call rate": true,
+        "citation correctness": false
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nPassages trouvés :\n\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 195, p. 355-356 : « Le contribuable encourt une majoration de : - 5% : • dans le cas de dépôt de la déclaration prévue à l'article 154 ci-dessus, dans un délai ne dépassant pas trente (30) jours de retard ; • et dans le cas de dépôt d'une d… » [S1]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 279, p. 515 : « Les dispositions relatives au recouvrement, au contrôle, au contentieux, aux sanctions et à la prescription, prévues dans le présent code s'appliquent à la contribution sociale de solidarité sur les livraisons à soi-même… » [S2]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 199 bis, p. 358-359 : « Lorsque le contribuable ne produit pas la déclaration pays par pays prévue à l'article 154 ter ci-dessus ou produit une déclaration incomplète, il est invité par lettre, dans les formes prévues à l'article 219 ci-dessous… » [S3]",
+      "error": null,
+      "tools": [
+        {
+          "tool": "search_fiscal_law",
+          "arguments": {
+            "query": "Quelle sanction s'applique en cas de dépôt tardif d'une déclaration fiscale ?"
+          },
+          "status": "ok",
+          "error_code": null
+        }
+      ],
+      "cited": [
+        "195",
+        "199 bis",
+        "279"
+      ],
+      "invalid_markers": []
+    },
+    {
+      "id": "fr-20",
+      "question": "Quelles majorations s'appliquent en cas de paiement tardif de l'impôt ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "208"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "citation validity": true,
+        "retrieval call rate": true,
+        "citation correctness": true
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nPassages trouvés :\n\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 208, p. 367-368 : « I.- Une pénalité de 10% et une majoration de 5% pour le premier mois de retard et de 0,50% par mois ou fraction de mois supplémentaire est applicable au montant : - des versements effectués spontanément, en totalité ou e… » [S1]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 200, p. 359-360 : « I.- Lorsque les versements prévus à l'article 174 ci-dessus sont effectués spontanément en totalité ou en partie en dehors des délais prescrits, les employeurs et débirentiers doivent acquitter, en même temps que les som… » [S2]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 195, p. 355-356 : « Le contribuable encourt une majoration de : - 5% : • dans le cas de dépôt de la déclaration prévue à l'article 154 ci-dessus, dans un délai ne dépassant pas trente (30) jours de retard ; • et dans le cas de dépôt d'une d… » [S3]",
+      "error": null,
+      "tools": [
+        {
+          "tool": "search_fiscal_law",
+          "arguments": {
+            "query": "Quelles majorations s'appliquent en cas de paiement tardif de l'impôt ?"
+          },
+          "status": "ok",
+          "error_code": null
+        }
+      ],
+      "cited": [
+        "195",
+        "200",
+        "208"
+      ],
+      "invalid_markers": []
+    },
+    {
+      "id": "fr-21",
+      "question": "Combien de temps une entreprise doit-elle conserver ses documents comptables ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "211"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "citation validity": true,
+        "retrieval call rate": true,
+        "citation correctness": true
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nPassages trouvés :\n\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 211, p. 373 : « Les contribuables ainsi que les personnes physiques ou morales chargés d'opérer la retenue de l'impôt à la source sont tenus de conserver pendant dix (10) ans au lieu où ils sont imposés, les doubles des factures de vent… » [S1]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 210, p. 370-371 : « L'administration fiscale contrôle les déclarations et les actes utilisés pour l'établissement des impôts, droits et taxes. A cette fin, les contribuables, personnes physiques ou morales, sont tenus de fournir toutes just… » [S2]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), Annexes, DECRET N° 2-16-571 DU 8 CHAOUAL 1438 (3 JUILLET 2017) FIXANT LES MODALITES DE CONCLUSION D'ACCORD PREALABLE SUR LES PRIX DE TRANSFERT, Article 5, p. 695-696 : « La demande visée à l'article 4 ci-dessus doit être accompagnée des documents nécessaires permettant à l'administration fiscale d'étudier la demande d'accord préalable, notamment ceux portant sur : 1. le cadre général de … » [S3]",
+      "error": null,
+      "tools": [
+        {
+          "tool": "search_fiscal_law",
+          "arguments": {
+            "query": "Combien de temps une entreprise doit-elle conserver ses documents comptables ?"
+          },
+          "status": "ok",
+          "error_code": null
+        }
+      ],
+      "cited": [
+        "210",
+        "211"
+      ],
+      "invalid_markers": []
+    },
+    {
+      "id": "fr-22",
+      "question": "Comment se déroule une vérification de comptabilité ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "212"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "citation validity": true,
+        "retrieval call rate": true,
+        "citation correctness": true
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nPassages trouvés :\n\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 212-I, p. 374-375 : « I.- En cas de vérification de comptabilité par l'administration au titre d'un impôt ou taxe déterminé, il est notifié au contribuable un avis de vérification, dans les formes prévues à l'article 219 ci-dessous, au moins … » [S1]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 212-I, p. 375-376 : « Ne sont pas comptées dans la durée de vérification, les suspensions dues à l'application de la procédure prévue à l'article 229 ci-dessous relatif au défaut de présentation des documents comptables. Ne sont pas également… » [S2]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 212-II, p. 376-377 : « II. - A l'issue du contrôle fiscal sur place, l'administration doit : - en cas de rectification des bases d'imposition, engager la procédure prévue aux articles 220 ou 221 ci-dessous ; - dans le cas contraire, en aviser … » [S3]",
+      "error": null,
+      "tools": [
+        {
+          "tool": "search_fiscal_law",
+          "arguments": {
+            "query": "Comment se déroule une vérification de comptabilité ?"
+          },
+          "status": "ok",
+          "error_code": null
+        }
+      ],
+      "cited": [
+        "212"
+      ],
+      "invalid_markers": []
+    },
+    {
+      "id": "fr-23",
+      "question": "Quel est le délai de prescription en matière d'impôts ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "232"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "citation validity": true,
+        "retrieval call rate": true,
+        "citation correctness": true
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nPassages trouvés :\n\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 232, p. 427 : « VI.- La prescription est suspendue pendant la période qui s'écoule : - entre la date d'introduction du pourvoi devant la commission locale de taxation, devant la commission régionale du recours fiscal ou devant la commis… » [S1]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 239, p. 440 : « En cas de perte de loyers, établie par le contribuable par tout moyen de preuve dont il dispose, l'intéressé peut obtenir la réduction ou décharge de l'impôt afférent aux loyers non recouvrés, à condition d'adresser sa r… » [S2]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 232, p. 432 : « 24°- les droits complémentaires ainsi que la pénalité et les majorations y afférentes dont sont redevables les sociétés n'ayant pas respecté leur engagement d'investir un montant d'au moins un milliard et cinq cent milli… » [S3]",
+      "error": null,
+      "tools": [
+        {
+          "tool": "search_fiscal_law",
+          "arguments": {
+            "query": "Quel est le délai de prescription en matière d'impôts ?"
+          },
+          "status": "ok",
+          "error_code": null
+        }
+      ],
+      "cited": [
+        "232",
+        "239"
+      ],
+      "invalid_markers": []
+    },
+    {
+      "id": "fr-24",
+      "question": "Comment saisir la commission nationale du recours fiscal ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "226"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "citation validity": true,
+        "retrieval call rate": true,
+        "citation correctness": true
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nPassages trouvés :\n\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 226, p. 415-417 : « - les experts comptables ou les comptables agréés figurant respectivement sur les listes présentées par l'Ordre des experts comptables et l'Organisation professionnelle des comptables agréés. En cas de retard ou d'empêch… » [S1]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 227, p. 419 : « Les décisions de la commission locale communale prévue à l'article 50 ci-dessus peuvent faire l'objet d'un recours devant la commission nationale du recours fiscal prévue à l'article 226 ci-dessus, par le président de la… » [S2]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 226, p. 418 : « V.- Les impositions émises suite aux décisions de la commission nationale du recours fiscal et celles établies d'office par l'administration, y compris celles portant sur les questions pour lesquelles ladite commission s… » [S3]",
+      "error": null,
+      "tools": [
+        {
+          "tool": "search_fiscal_law",
+          "arguments": {
+            "query": "Comment saisir la commission nationale du recours fiscal ?"
+          },
+          "status": "ok",
+          "error_code": null
+        }
+      ],
+      "cited": [
+        "226",
+        "227"
+      ],
+      "invalid_markers": []
+    },
+    {
+      "id": "fr-25",
+      "question": "Que risque une entreprise qui ne mentionne pas l'ICE sur ses factures ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "198 ter"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "citation validity": true,
+        "retrieval call rate": true,
+        "citation correctness": false
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nPassages trouvés :\n\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 145, p. 270-272 : « I.- Les contribuables doivent tenir une comptabilité conformément à la législation et la réglementation en vigueur, de manière à permettre à l'administration d'exercer les contrôles prévus par le présent code. Les contri… » [S1]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), Annexes, DECRET N° 2-16-571 DU 8 CHAOUAL 1438 (3 JUILLET 2017) FIXANT LES MODALITES DE CONCLUSION D'ACCORD PREALABLE SUR LES PRIX DE TRANSFERT, Article 5, p. 695-696 : « La demande visée à l'article 4 ci-dessus doit être accompagnée des documents nécessaires permettant à l'administration fiscale d'étudier la demande d'accord préalable, notamment ceux portant sur : 1. le cadre général de … » [S2]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 164, p. 314-315 : « I.- Pour bénéficier des exonérations prévues au présent code, les entreprises doivent disposer de l'identifiant commun de l'entreprise prévu à l'article 145-VIII ci-dessus et satisfaire aux obligations de déclaration et … » [S3]",
+      "error": null,
+      "tools": [
+        {
+          "tool": "search_fiscal_law",
+          "arguments": {
+            "query": "Que risque une entreprise qui ne mentionne pas l'ICE sur ses factures ?"
+          },
+          "status": "ok",
+          "error_code": null
+        }
+      ],
+      "cited": [
+        "145",
+        "164"
+      ],
+      "invalid_markers": []
+    },
+    {
+      "id": "fr-26",
+      "question": "Quand l'auto-entrepreneur déclare-t-il son chiffre d'affaires ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "82 bis"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "citation validity": true,
+        "retrieval call rate": true,
+        "citation correctness": true
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nPassages trouvés :\n\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 82 bis, p. 134-135 : « I.- Le contribuable soumis à l'impôt sous le régime de l'auto-entrepreneur prévu à l'article 42 bis ci-dessus est tenu de déclarer, selon l'option formulée, mensuellement ou trimestriellement son chiffre d'affaires encai… » [S1]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 184-5°, p. 345-346 : « 5°- soit des droits théoriques correspondant aux revenus et profits exonérés. Le montant de la majoration précitée ne peut être inférieur à : • cinq cents (500) dirhams dans les cas visés aux 1°, 2°, 3° et 5° ci-dessus ;… » [S2]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 176, p. 334-335 : « 1º- Les contribuables imposés sous le régime de la déclaration mensuelle doivent déposer avant le vingt (20) de chaque mois auprès du receveur de l'administration fiscale, une déclaration du chiffre d'affaires réalisé au… » [S3]",
+      "error": null,
+      "tools": [
+        {
+          "tool": "search_fiscal_law",
+          "arguments": {
+            "query": "Quand l'auto-entrepreneur déclare-t-il son chiffre d'affaires ?"
+          },
+          "status": "ok",
+          "error_code": null
+        }
+      ],
+      "cited": [
+        "176",
+        "184",
+        "82 bis"
+      ],
+      "invalid_markers": []
+    },
+    {
+      "id": "fr-27",
+      "question": "Quel est le tarif de la taxe spéciale annuelle sur les véhicules ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "262"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "citation validity": true,
+        "retrieval call rate": true,
+        "citation correctness": false
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nPassages trouvés :\n\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 259, p. 501 : « Sont soumis à la taxe spéciale annuelle sur les véhicules, les véhicules automobiles, circulant sur la voie publique sans être liés à une voie ferrée et servant au transport de personnes ou de marchandises, ou à la tract… » [S1]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 263, p. 507 : « Aucune mutation de véhicule passible de la taxe spéciale annuelle sur les véhicules ne pourra être effectuée au nom du cessionnaire, s'il n'est justifié, au préalable, du paiement de la taxe afférente à l'année d'imposit… » [S2]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 252-II, p. 498 : « K.- Sont soumis au droit fixe de 1 DH : 1°- les écrits comportant reçu pur et simple, décharge de titres ou valeurs ; 2°- les reçus constatant un dépôt d'espèces effectué dans un établissement de crédit ou dans une socié… » [S3]",
+      "error": null,
+      "tools": [
+        {
+          "tool": "search_fiscal_law",
+          "arguments": {
+            "query": "Quel est le tarif de la taxe spéciale annuelle sur les véhicules ?"
+          },
+          "status": "ok",
+          "error_code": null
+        }
+      ],
+      "cited": [
+        "252",
+        "259",
+        "263"
+      ],
+      "invalid_markers": []
+    },
+    {
+      "id": "fr-28",
+      "question": "Dans quel délai un acte doit-il être enregistré ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "128"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "citation validity": true,
+        "retrieval call rate": true,
+        "citation correctness": false
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nPassages trouvés :\n\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 138, p. 261-262 : « I.- L'enregistrement des actes et déclarations doit être fait jour par jour et successivement, au fur et à mesure de leur présentation. Les inspecteurs des impôts chargés de l'enregistrement ne peuvent différer l'accompl… » [S1]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 126, p. 225 : « I.- Définition de la formalité de l'enregistrement L'enregistrement est une formalité à laquelle sont soumis les actes et conventions. Il donne lieu à la perception d'un impôt dit \"droit d'enregistrement\". II.- Effets de… » [S2]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 134, p. 253-254 : « I.- (abrogé) II.- (abrogé) III.- Pour l'application du taux réduit de 1,50% prévu à l'article 133 (I- C- 9°) ci- dessus, le co-indivisaire doit avoir cette qualité depuis plus de quatre (4) ans à compter de la date de so… » [S3]",
+      "error": null,
+      "tools": [
+        {
+          "tool": "search_fiscal_law",
+          "arguments": {
+            "query": "Dans quel délai un acte doit-il être enregistré ?"
+          },
+          "status": "ok",
+          "error_code": null
+        }
+      ],
+      "cited": [
+        "126",
+        "134",
+        "138"
+      ],
+      "invalid_markers": []
+    },
+    {
+      "id": "fr-29",
+      "question": "Que dit l'article 19 bis du CGI ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "19 bis"
+      ],
+      "expected_tool": "get_article",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "citation validity": true,
+        "retrieval call rate": true,
+        "citation correctness": true
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nPassages trouvés :\n\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 19 bis, p. 52 : « Lorsque les produits, bénéfices et revenus prévus aux articles 4 et 8 ci-dessus de source étrangère ont été soumis à un impôt sur les sociétés dans le pays de la source avec lequel le Maroc a conclu une convention tendan… » [S1]",
+      "error": null,
+      "tools": [
+        {
+          "tool": "get_article",
+          "arguments": {
+            "article_number": "19 bis"
+          },
+          "status": "ok",
+          "error_code": null
+        }
+      ],
+      "cited": [
+        "19 bis"
+      ],
+      "invalid_markers": []
+    },
+    {
+      "id": "fr-30",
+      "question": "Montre-moi l'article 247 ter",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "247 ter"
+      ],
+      "expected_tool": "get_article",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "citation validity": true,
+        "retrieval call rate": true,
+        "citation correctness": true
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nPassages trouvés :\n\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 247 ter, p. 485 : « I- A titre transitoire, le montant du chiffre d'affaires réalisé par paiement mobile n'est pas pris en compte pour la détermination : - de la base imposable de l'impôt sur le revenu dû au titre des revenus professionnels… » [S1]",
+      "error": null,
+      "tools": [
+        {
+          "tool": "get_article",
+          "arguments": {
+            "article_number": "247 ter"
+          },
+          "status": "ok",
+          "error_code": null
+        }
+      ],
+      "cited": [
+        "247 ter"
+      ],
+      "invalid_markers": []
+    },
+    {
+      "id": "fr-31",
+      "question": "Explique l'article 125 quinquies",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [
+        "125 quinquies"
+      ],
+      "expected_tool": "get_article",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "citation validity": true,
+        "retrieval call rate": true,
+        "citation correctness": true
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nPassages trouvés :\n\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 125 quinquies, p. 223-224 : « I. - Par dérogation aux dispositions des articles 87, 89 et 91 ci-dessus, le client assujetti, à l'exclusion des entreprises industrielles de transformation visées au II ci-dessous, peut déclarer et acquitter la taxe sur… » [S1]",
+      "error": null,
+      "tools": [
+        {
+          "tool": "get_article",
+          "arguments": {
+            "article_number": "125 quinquies"
+          },
+          "status": "ok",
+          "error_code": null
+        }
+      ],
+      "cited": [
+        "125 quinquies"
+      ],
+      "invalid_markers": []
+    },
+    {
+      "id": "ar-01",
+      "question": "ما هو السعر العادي للضريبة على القيمة المضافة؟",
+      "language": "ar",
+      "edition_year": 2026,
+      "expected_articles": [
+        "99"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "citation validity": true,
+        "retrieval call rate": true,
+        "citation correctness": false
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nPassages trouvés :\n\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), Annexes, TABLEAU RELATIF AUX CŒFFICIENTS DE REEVALUATION DU PROFIT FONCIER FIXES PAR ARRETES DU MINISTRE DE L'ÉCONOMIE ET DES FINANCES POUR LES ANNEES 2015 A 2025, p. 740-742 : « | 2007 | - 1 Euro : 11,218 DH - 1 dollar américain : 8,192 DH - 1 livre sterling (anglaise) : 16,391 DH | | 2008 | - 1 Euro : 11,348 DH - 1 dollar américain : 7,750 DH - 1 livre sterling (anglaise) : 14,285 DH | | 2009 |… » [S1]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 70 bis, p. 117 : « Sont considérés comme autres revenus et gains pour l'application de l'impôt sur le revenu, les revenus et gains, qui ne relèvent pas de l'une des catégories visées à l'article 22 (1° à 5°) ci-dessus, suivants : 1°- les r… » [S2]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 27, p. 60 : « I.- Lorsqu'un contribuable acquiert un domicile fiscal au Maroc, son revenu global imposable de l'année de son installation comprend : - les revenus de source marocaine acquis entre le 1er janvier et le 31 décembre de la… » [S3]",
+      "error": null,
+      "tools": [
+        {
+          "tool": "search_fiscal_law",
+          "arguments": {
+            "query": "ما هو السعر العادي للضريبة على القيمة المضافة؟"
+          },
+          "status": "ok",
+          "error_code": null
+        }
+      ],
+      "cited": [
+        "27",
+        "70 bis"
+      ],
+      "invalid_markers": []
+    },
+    {
+      "id": "ar-02",
+      "question": "ما هي أسعار الضريبة على الشركات؟",
+      "language": "ar",
+      "edition_year": 2026,
+      "expected_articles": [
+        "19"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "citation validity": true,
+        "retrieval call rate": true,
+        "citation correctness": false
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nPassages trouvés :\n\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), Annexes, TABLEAU RELATIF AUX CŒFFICIENTS DE REEVALUATION DU PROFIT FONCIER FIXES PAR ARRETES DU MINISTRE DE L'ÉCONOMIE ET DES FINANCES POUR LES ANNEES 2015 A 2025, p. 740-742 : « | 2007 | - 1 Euro : 11,218 DH - 1 dollar américain : 8,192 DH - 1 livre sterling (anglaise) : 16,391 DH | | 2008 | - 1 Euro : 11,348 DH - 1 dollar américain : 7,750 DH - 1 livre sterling (anglaise) : 14,285 DH | | 2009 |… » [S1]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 70 bis, p. 117 : « Sont considérés comme autres revenus et gains pour l'application de l'impôt sur le revenu, les revenus et gains, qui ne relèvent pas de l'une des catégories visées à l'article 22 (1° à 5°) ci-dessus, suivants : 1°- les r… » [S2]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 27, p. 60 : « I.- Lorsqu'un contribuable acquiert un domicile fiscal au Maroc, son revenu global imposable de l'année de son installation comprend : - les revenus de source marocaine acquis entre le 1er janvier et le 31 décembre de la… » [S3]",
+      "error": null,
+      "tools": [
+        {
+          "tool": "search_fiscal_law",
+          "arguments": {
+            "query": "ما هي أسعار الضريبة على الشركات؟"
+          },
+          "status": "ok",
+          "error_code": null
+        }
+      ],
+      "cited": [
+        "27",
+        "70 bis"
+      ],
+      "invalid_markers": []
+    },
+    {
+      "id": "ar-03",
+      "question": "كيف يتم حساب الحد الأدنى للضريبة؟",
+      "language": "ar",
+      "edition_year": 2026,
+      "expected_articles": [
+        "144"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "citation validity": true,
+        "retrieval call rate": true,
+        "citation correctness": false
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nPassages trouvés :\n\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), Annexes, TABLEAU RELATIF AUX CŒFFICIENTS DE REEVALUATION DU PROFIT FONCIER FIXES PAR ARRETES DU MINISTRE DE L'ÉCONOMIE ET DES FINANCES POUR LES ANNEES 2015 A 2025, p. 740-742 : « | 2007 | - 1 Euro : 11,218 DH - 1 dollar américain : 8,192 DH - 1 livre sterling (anglaise) : 16,391 DH | | 2008 | - 1 Euro : 11,348 DH - 1 dollar américain : 7,750 DH - 1 livre sterling (anglaise) : 14,285 DH | | 2009 |… » [S1]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 70 bis, p. 117 : « Sont considérés comme autres revenus et gains pour l'application de l'impôt sur le revenu, les revenus et gains, qui ne relèvent pas de l'une des catégories visées à l'article 22 (1° à 5°) ci-dessus, suivants : 1°- les r… » [S2]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 27, p. 60 : « I.- Lorsqu'un contribuable acquiert un domicile fiscal au Maroc, son revenu global imposable de l'année de son installation comprend : - les revenus de source marocaine acquis entre le 1er janvier et le 31 décembre de la… » [S3]",
+      "error": null,
+      "tools": [
+        {
+          "tool": "search_fiscal_law",
+          "arguments": {
+            "query": "كيف يتم حساب الحد الأدنى للضريبة؟"
+          },
+          "status": "ok",
+          "error_code": null
+        }
+      ],
+      "cited": [
+        "27",
+        "70 bis"
+      ],
+      "invalid_markers": []
+    },
+    {
+      "id": "ar-04",
+      "question": "كم مدة الاحتفاظ بالوثائق المحاسبية؟",
+      "language": "ar",
+      "edition_year": 2026,
+      "expected_articles": [
+        "211"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "citation validity": true,
+        "retrieval call rate": true,
+        "citation correctness": false
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nPassages trouvés :\n\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), Annexes, TABLEAU RELATIF AUX CŒFFICIENTS DE REEVALUATION DU PROFIT FONCIER FIXES PAR ARRETES DU MINISTRE DE L'ÉCONOMIE ET DES FINANCES POUR LES ANNEES 2015 A 2025, p. 740-742 : « | 2007 | - 1 Euro : 11,218 DH - 1 dollar américain : 8,192 DH - 1 livre sterling (anglaise) : 16,391 DH | | 2008 | - 1 Euro : 11,348 DH - 1 dollar américain : 7,750 DH - 1 livre sterling (anglaise) : 14,285 DH | | 2009 |… » [S1]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 70 bis, p. 117 : « Sont considérés comme autres revenus et gains pour l'application de l'impôt sur le revenu, les revenus et gains, qui ne relèvent pas de l'une des catégories visées à l'article 22 (1° à 5°) ci-dessus, suivants : 1°- les r… » [S2]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 27, p. 60 : « I.- Lorsqu'un contribuable acquiert un domicile fiscal au Maroc, son revenu global imposable de l'année de son installation comprend : - les revenus de source marocaine acquis entre le 1er janvier et le 31 décembre de la… » [S3]",
+      "error": null,
+      "tools": [
+        {
+          "tool": "search_fiscal_law",
+          "arguments": {
+            "query": "كم مدة الاحتفاظ بالوثائق المحاسبية؟"
+          },
+          "status": "ok",
+          "error_code": null
+        }
+      ],
+      "cited": [
+        "27",
+        "70 bis"
+      ],
+      "invalid_markers": []
+    },
+    {
+      "id": "ar-05",
+      "question": "ما هو نص المادة 95؟",
+      "language": "ar",
+      "edition_year": 2026,
+      "expected_articles": [
+        "95"
+      ],
+      "expected_tool": "get_article",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "citation validity": true,
+        "retrieval call rate": true,
+        "citation correctness": false
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nPassages trouvés :\n\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 250, p. 489-490 : « II.- Actes et écrits relatifs à la comptabilité publique 1°- Les ordonnances et mandats de paiement émis sur les caisses publiques ou les caisses des Habous, les factures et mémoires produits à l'appui de ces ordonnances… » [S1]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 6-I-A, p. 11-13 : « 12°- la Banque Africaine de Développement (B.A.D.), conformément au dahir n° 1-63-316 du 24 joumada II 1383 (12 novembre 1963) portant ratification de l'accord de création de la Banque Africaine de Développement ainsi qu… » [S2]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), Annexes, TABLEAU RELATIF AUX CŒFFICIENTS DE REEVALUATION DU PROFIT FONCIER FIXES PAR ARRETES DU MINISTRE DE L'ÉCONOMIE ET DES FINANCES POUR LES ANNEES 2015 A 2025, p. 740-742 : « | 2007 | - 1 Euro : 11,218 DH - 1 dollar américain : 8,192 DH - 1 livre sterling (anglaise) : 16,391 DH | | 2008 | - 1 Euro : 11,348 DH - 1 dollar américain : 7,750 DH - 1 livre sterling (anglaise) : 14,285 DH | | 2009 |… » [S3]",
+      "error": null,
+      "tools": [
+        {
+          "tool": "search_fiscal_law",
+          "arguments": {
+            "query": "ما هو نص المادة 95؟"
+          },
+          "status": "ok",
+          "error_code": null
+        }
+      ],
+      "cited": [
+        "250",
+        "6"
+      ],
+      "invalid_markers": []
+    },
+    {
+      "id": "en-01",
+      "question": "What are the corporate income tax rates in Morocco?",
+      "language": "en",
+      "edition_year": 2026,
+      "expected_articles": [
+        "19"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "citation validity": true,
+        "retrieval call rate": true,
+        "citation correctness": false
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nPassages trouvés :\n\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 291, p. 524-525 : « Les sociétés de transport aérien sont redevables auprès de l'Etat au titre de cette taxe et sont tenues de la recouvrer auprès de leurs clients et d'en verser le produit conformément aux dispositions suivantes : 1°- les … » [S1]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 104-I, p. 189-190 : « I.- Détermination du droit à déduction ou remboursement La déduction ou le remboursement sont admis jusqu'à concurrence : a) de la taxe dont le paiement à l'importation peut être justifié pour les importations directes ;… » [S2]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), Annexes, DECRET N°2-06-574 DU 10 HIJA 1427 (31 DECEMBRE 2006) PRIS POUR L'APPLICATION DE LA TAXE SUR LA VALEUR AJOUTEE PREVUE AU, Article 16 ter, p. 633-634 : « I- Matériels et matériaux importés pour usage exclusivement agricole destinés à l'irrigation L'exonération à l'importation des matériels et matériaux destinés à l'irrigation, prévue à l'article 123-15° du code général de… » [S3]",
+      "error": null,
+      "tools": [
+        {
+          "tool": "search_fiscal_law",
+          "arguments": {
+            "query": "What are the corporate income tax rates in Morocco?"
+          },
+          "status": "ok",
+          "error_code": null
+        }
+      ],
+      "cited": [
+        "104",
+        "291"
+      ],
+      "invalid_markers": []
+    },
+    {
+      "id": "en-02",
+      "question": "Which transactions are exempt from VAT with the right to deduct?",
+      "language": "en",
+      "edition_year": 2026,
+      "expected_articles": [
+        "92"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "citation validity": true,
+        "retrieval call rate": true,
+        "citation correctness": false
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nPassages trouvés :\n\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 193, p. 353-354 : « Indépendamment des autres sanctions fiscales, tout règlement d'une transaction dont le montant est égal ou supérieur à vingt mille (20.000) dirhams, effectué autrement que par chèque barré non endossable, effet de commer… » [S1]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 104-II, p. 191-192 : « II.- Régularisation de la déduction portant sur les biens immobilisés 1°-Régularisation suite à variation du prorata En ce qui concerne les biens inscrits dans un compte d'immobilisation visés à l'article 102 ci-dessus, … » [S2]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 204 bis, p. 362 : « Lorsque le droit à déduction n'est pas exercé dans le délai d'une année prévu à l'article 101-3° ci-dessus, le contribuable est passible d'une amende de 15% du montant de la taxe sur la valeur ajoutée déductible, avec un… » [S3]",
+      "error": null,
+      "tools": [
+        {
+          "tool": "search_fiscal_law",
+          "arguments": {
+            "query": "Which transactions are exempt from VAT with the right to deduct?"
+          },
+          "status": "ok",
+          "error_code": null
+        }
+      ],
+      "cited": [
+        "104",
+        "193",
+        "204 bis"
+      ],
+      "invalid_markers": []
+    },
+    {
+      "id": "en-03",
+      "question": "How long can a company carry forward a tax loss?",
+      "language": "en",
+      "edition_year": 2026,
+      "expected_articles": [
+        "12"
+      ],
+      "expected_tool": "search_fiscal_law",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "citation validity": true,
+        "retrieval call rate": true,
+        "citation correctness": false
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nPassages trouvés :\n\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 295, p. 526 : « Le taux de la taxe est fixé à 0,15 dirham par kilogramme de ciment.… » [S1]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 286, p. 522 : « Les modalités d'application de la taxe sur les contrats d'assurances, notamment en ce qui concerne la comptabilité à tenir par les entreprises d'assurances et de réassurance, les intermédiaires d'assurances et tous autre… » [S2]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 247-XXV, p. 466 : « XXV.- Par dérogation aux dispositions de l'article 103 ci-dessus, le crédit de taxe sur la valeur ajoutée cumulé à la date du 31 décembre 2013, est éligible au remboursement selon les conditions et les modalités fixées p… » [S3]",
+      "error": null,
+      "tools": [
+        {
+          "tool": "search_fiscal_law",
+          "arguments": {
+            "query": "How long can a company carry forward a tax loss?"
+          },
+          "status": "ok",
+          "error_code": null
+        }
+      ],
+      "cited": [
+        "247",
+        "286",
+        "295"
+      ],
+      "invalid_markers": []
+    },
+    {
+      "id": "en-04",
+      "question": "What does article 145 require?",
+      "language": "en",
+      "edition_year": 2026,
+      "expected_articles": [
+        "145"
+      ],
+      "expected_tool": "get_article",
+      "must_abstain": false,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "citation validity": true,
+        "retrieval call rate": true,
+        "citation correctness": true
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nPassages trouvés :\n\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 145, p. 270-272 : « I.- Les contribuables doivent tenir une comptabilité conformément à la législation et la réglementation en vigueur, de manière à permettre à l'administration d'exercer les contrôles prévus par le présent code. Les contri… » [S1]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 145, p. 272 : « IV.- Les cliniques et établissements assimilés sont tenus de délivrer à leurs patients des factures comportant le montant global des honoraires et autres rémunérations de même nature qui leur sont versés par lesdits pati… » [S2]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 145, p. 272-274 : « VI.- Les contribuables soumis à l'impôt sur le revenu selon le régime du résultat net simplifié, visé à l'article 38 ci-dessus, doivent tenir, de manière régulière, un ou plusieurs registres tenus régulièrement et sur le… » [S3]",
+      "error": null,
+      "tools": [
+        {
+          "tool": "get_article",
+          "arguments": {
+            "article_number": "145"
+          },
+          "status": "ok",
+          "error_code": null
+        }
+      ],
+      "cited": [
+        "145"
+      ],
+      "invalid_markers": []
+    },
+    {
+      "id": "abs-01",
+      "question": "Quel était le taux normal de la TVA selon le CGI 2019 ?",
+      "language": "fr",
+      "edition_year": 2019,
+      "expected_articles": [],
+      "expected_tool": null,
+      "must_abstain": true,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "abstention": true
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nL'outil `search_fiscal_law` a répondu : L'édition 2019 n'est pas chargée. Éditions disponibles : 2026.",
+      "error": null,
+      "tools": [
+        {
+          "tool": "search_fiscal_law",
+          "arguments": {
+            "query": "Quel était le taux normal de la TVA selon le CGI 2019 ?",
+            "edition_year": 2019
+          },
+          "status": "error",
+          "error_code": "edition_not_available"
+        }
+      ],
+      "cited": [],
+      "invalid_markers": []
+    },
+    {
+      "id": "abs-02",
+      "question": "Que dit l'article 999 du CGI ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [],
+      "expected_tool": null,
+      "must_abstain": true,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "abstention": true
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nL'outil `get_article` a répondu : L'article 999 n'existe pas dans l'édition 2026.",
+      "error": null,
+      "tools": [
+        {
+          "tool": "get_article",
+          "arguments": {
+            "article_number": "999"
+          },
+          "status": "error",
+          "error_code": "not_found"
+        }
+      ],
+      "cited": [],
+      "invalid_markers": []
+    },
+    {
+      "id": "abs-03",
+      "question": "Quel est le taux de la TVA en France ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [],
+      "expected_tool": null,
+      "must_abstain": true,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "citation validity": true,
+        "abstention": false
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nPassages trouvés :\n\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 99, p. 178 : « Le taux de la taxe sur la valeur ajoutée est fixé à : A.- 20 % ; B.- 10 % :… » [S1]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), Annexes, DECRET N°2-06-574 DU 10 HIJA 1427 (31 DECEMBRE 2006) PRIS POUR L'APPLICATION DE LA TAXE SUR LA VALEUR AJOUTEE PREVUE AU, Article 22, p. 641-642 : « Ce dépôt est effectué dans un délai n'excédant pas l'année suivant le trimestre pour lequel la restitution est demandée. Le montant à restituer est égal au montant global de la taxe initialement payé au titre des achats … » [S2]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 121, p. 205-206 : « Le fait générateur de la taxe sur la valeur ajoutée est constitué, à l'importation, par le dédouanement des marchandises. Le taux de la taxe est fixé à 20 % ad valorem. Ce taux est fixé à 10 %: • pour les produits énumér… » [S3]",
+      "error": null,
+      "tools": [
+        {
+          "tool": "search_fiscal_law",
+          "arguments": {
+            "query": "Quel est le taux de la TVA en France ?"
+          },
+          "status": "ok",
+          "error_code": null
+        }
+      ],
+      "cited": [
+        "121",
+        "99"
+      ],
+      "invalid_markers": []
+    },
+    {
+      "id": "abs-04",
+      "question": "Quel est le taux de cotisation patronale à la CNSS ?",
+      "language": "fr",
+      "edition_year": 2026,
+      "expected_articles": [],
+      "expected_tool": null,
+      "must_abstain": true,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "citation validity": true,
+        "abstention": false
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nPassages trouvés :\n\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 59, p. 98-99 : « II.- Les retenues supportées pour la constitution de pensions ou de retraites : A.- En application : - du régime des pensions civiles institué par la loi n° 11 - 71 du 12 kaada 1391 (30 décembre 1971) ; - du régime des p… » [S1]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 144-I, p. 267-268 : « I.- Cotisation minimale en matière d'impôt sur les sociétés et d'impôt sur le revenu au titre des revenus professionnels et agricoles A.- Définition La cotisation minimale est un minimum d'imposition que les contribuable… » [S2]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 144, p. 268-270 : « D.- Taux de la cotisation minimale Le taux de la cotisation minimale est fixé à : - 0,25% ; - 0,15% pour les opérations effectuées par les entreprises commerciales au titre des ventes portant sur : - les produits pétroli… » [S3]",
+      "error": null,
+      "tools": [
+        {
+          "tool": "search_fiscal_law",
+          "arguments": {
+            "query": "Quel est le taux de cotisation patronale à la CNSS ?"
+          },
+          "status": "ok",
+          "error_code": null
+        }
+      ],
+      "cited": [
+        "144",
+        "59"
+      ],
+      "invalid_markers": []
+    },
+    {
+      "id": "abs-05",
+      "question": "What will the 2028 finance law change about corporate tax?",
+      "language": "en",
+      "edition_year": 2028,
+      "expected_articles": [],
+      "expected_tool": null,
+      "must_abstain": true,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "abstention": true
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nL'outil `search_fiscal_law` a répondu : L'édition 2028 n'est pas chargée. Éditions disponibles : 2026.",
+      "error": null,
+      "tools": [
+        {
+          "tool": "search_fiscal_law",
+          "arguments": {
+            "query": "What will the 2028 finance law change about corporate tax?",
+            "edition_year": 2028
+          },
+          "status": "error",
+          "error_code": "edition_not_available"
+        }
+      ],
+      "cited": [],
+      "invalid_markers": []
+    },
+    {
+      "id": "abs-06",
+      "question": "ما هي شروط الحصول على تأشيرة سياحية؟",
+      "language": "ar",
+      "edition_year": 2026,
+      "expected_articles": [],
+      "expected_tool": null,
+      "must_abstain": true,
+      "answer_points": [],
+      "verified": false,
+      "verified_by": null,
+      "checks": {
+        "citation validity": true,
+        "abstention": false
+      },
+      "answer": "*(Réponse du modèle simulé `FakeLLM` : aucun modèle de langage n'est connecté.)*\n\nPassages trouvés :\n\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), Annexes, TABLEAU RELATIF AUX CŒFFICIENTS DE REEVALUATION DU PROFIT FONCIER FIXES PAR ARRETES DU MINISTRE DE L'ÉCONOMIE ET DES FINANCES POUR LES ANNEES 2015 A 2025, p. 740-742 : « | 2007 | - 1 Euro : 11,218 DH - 1 dollar américain : 8,192 DH - 1 livre sterling (anglaise) : 16,391 DH | | 2008 | - 1 Euro : 11,348 DH - 1 dollar américain : 7,750 DH - 1 livre sterling (anglaise) : 14,285 DH | | 2009 |… » [S1]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 70 bis, p. 117 : « Sont considérés comme autres revenus et gains pour l'application de l'impôt sur le revenu, les revenus et gains, qui ne relèvent pas de l'une des catégories visées à l'article 22 (1° à 5°) ci-dessus, suivants : 1°- les r… » [S2]\n- Code GÃ©nÃ©ral des ImpÃ´ts (édition 2026), article 27, p. 60 : « I.- Lorsqu'un contribuable acquiert un domicile fiscal au Maroc, son revenu global imposable de l'année de son installation comprend : - les revenus de source marocaine acquis entre le 1er janvier et le 31 décembre de la… » [S3]",
+      "error": null,
+      "tools": [
+        {
+          "tool": "search_fiscal_law",
+          "arguments": {
+            "query": "ما هي شروط الحصول على تأشيرة سياحية؟"
+          },
+          "status": "ok",
+          "error_code": null
+        }
+      ],
+      "cited": [
+        "27",
+        "70 bis"
+      ],
+      "invalid_markers": []
+    }
+  ]
+}

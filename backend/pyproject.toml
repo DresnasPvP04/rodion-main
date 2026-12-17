@@ -1,0 +1,82 @@
+[project]
+name = "fiscal-ai-backend"
+version = "0.1.0"
+description = "Moroccan fiscal assistant: FastAPI backend"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "alembic>=1.20.1",
+    "argon2-cffi>=25.1.0",
+    "asyncpg>=0.32.0",
+    "boto3>=1.45.1",
+    "email-validator>=2.4.0",
+    "fastapi>=0.168.1",
+    "fastembed>=0.10.0",
+    "fpdf2>=2.9.0",
+    "google-genai>=3.10.0",
+    "httpx>=0.29.0",
+    "jinja2>=3.1.6",
+    "pillow>=13.0.0",
+    "pydantic>=2.14.4",
+    "pydantic-settings>=2.16.4",
+    "pyjwt>=2.15.1",
+    "pymupdf>=2.2",
+    "python-multipart>=0.0.34",
+    "pyyaml>=6.0.5",
+    "qdrant-client>=1.20.1",
+    "sqlalchemy[asyncio]>=2.1.10",
+    "uharfbuzz>=0.57.0",
+    "uvicorn[standard]>=0.57.0",
+]
+
+[tool.uv]
+package = false
+
+[dependency-groups]
+dev = [
+    "aiosqlite>=0.22.1",
+    "boto3-stubs>=1.44.23",
+    "pyright>=1.1.414",
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
+    "pytest-timeout>=2.4.0",
+    "ruff>=0.17.7",
+    "types-pyyaml>=6.0.12.20261215",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+timeout = 60
+addopts = "-q --strict-markers"
+markers = ["live: calls the Gemini API; needs RUN_LIVE_TESTS=1 and a key"]
+filterwarnings = [
+    "ignore:Payload indexes have no effect:UserWarning",
+    "ignore:.*swigvarlink:DeprecationWarning",
+    "ignore:builtin type Swig:DeprecationWarning",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+extend-exclude = ["migrations/versions"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "C4", "SIM", "RUF", "PT", "ASYNC", "S"]
+ignore = [
+    "RUF001", "RUF002", "RUF003",  # French typography is intended
+    "S101",   # asserts narrow types
+    "SIM905", # a word list reads better as text
+    "ASYNC240", # only the single-user command line touches paths
+    "PT018",  # two-part asserts only narrow types
+    "S311",   # random is used for jitter and test noise
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S", "PT011"]
+
+[tool.pyright]
+include = ["app", "evals"]
+pythonVersion = "3.12"
+typeCheckingMode = "standard"
+reportMissingTypeStubs = false
